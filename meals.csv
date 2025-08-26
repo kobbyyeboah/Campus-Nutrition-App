@@ -1,0 +1,125 @@
+meal_id,name,meal_type,cuisine,dietary_tags,calories,protein_g,carbs_g,fat_g,ingredients
+B01,Overnight Oats with Banana & Peanut Butter,breakfast,American,vegetarian,420,16,52,16,rolled oats; milk; banana; peanut butter; chia
+B02,Greek Yogurt Parfait with Berries & Granola,breakfast,American,vegetarian,350,22,45,8,greek yogurt; berries; granola; honey
+B03,Avocado Toast with Egg,breakfast,American,vegetarian,380,16,36,18,sourdough; avocado; egg; lemon
+B04,Açaí Bowl with Granola & Fruit,breakfast,Brazilian,vegetarian,410,7,68,12,açaí puree; banana; berries; granola
+B05,"Protein Smoothie (Banana, Spinach, Whey)",breakfast,American,vegetarian,320,28,36,6,whey protein; banana; spinach; milk
+B06,Miso Soup with Tofu & Brown Rice (Light),breakfast,Japanese,vegan,290,15,42,6,miso; tofu; spring onions; brown rice
+B07,Onigiri (Tuna Mayo) & Fruit,breakfast,Japanese,,360,16,52,9,rice ball; tuna; mayo; nori; fruit
+B08,Pão de Queijo & Scrambled Eggs,breakfast,Brazilian,,430,21,35,20,cheese bread; eggs; milk
+B09,Ratatouille with Poached Egg on Toast,breakfast,French,vegetarian,370,17,44,13,eggplant; zucchini; tomato; egg; toast
+B10,Millet Porridge with Groundnuts,breakfast,African,vegan,380,12,60,12,millet; peanuts; plant-based milk
+BR01,Smoked Salmon Bagel with Cream Cheese,brunch,American,,520,26,56,20,bagel; salmon; cream cheese
+BR02,Croque Monsieur & Side Salad,brunch,French,,600,31,54,28,ham; cheese; bread; béchamel
+BR03,Okonomiyaki (Cabbage Pancake),brunch,Japanese,,480,20,58,18,cabbage; egg; flour; sauce
+BR04,Waakye Bowl (Beans & Rice) with Egg,brunch,African,,610,26,86,16,rice; beans; egg; shito
+BR05,Bibimbap (Veg) with Fried Egg,brunch,Asian,vegetarian,570,20,80,18,rice; assorted veg; gochujang; egg
+L01,Chicken Salad Wrap,lunch,American,,480,34,48,16,tortilla; chicken; lettuce; yogurt dressing
+L02,Turkey Chili with Brown Rice,lunch,American,,560,38,60,14,ground turkey; beans; tomato; rice
+L03,Grilled Salmon with Quinoa & Veg,lunch,American,,610,42,50,22,salmon; quinoa; broccoli; lemon
+L04,Tofu Stir-Fry with Veg & Rice,lunch,Asian,vegan,520,28,70,14,tofu; bell pepper; soy sauce; rice
+L05,Pho (Beef) with Rice Noodles,lunch,Asian,,560,36,68,12,beef broth; rice noodles; herbs
+L06,"Bento: Teriyaki Chicken, Rice & Greens",lunch,Japanese,,650,38,76,16,chicken; teriyaki; rice; bok choy
+L07,"Salade Niçoise (Tuna, Egg, Olive)",lunch,French,,520,34,28,24,tuna; egg; potato; green beans; olives
+L08,Coq au Vin with Potatoes,lunch,French,,680,48,50,24,chicken; red wine sauce; mushrooms; potato
+L09,Jollof Rice with Grilled Chicken & Slaw,lunch,African,,700,42,90,18,rice; tomato; chicken; cabbage slaw
+L10,Kontomire Stew with Boiled Yam,lunch,African,,620,24,82,18,cocoyam leaves; palm oil; egg; fish; yam
+L11,Feijoada (Black Bean Stew) & Rice,lunch,Brazilian,,690,36,86,18,black beans; pork; rice; orange
+L12,Moqueca (Fish Stew) & Rice,lunch,Brazilian,,610,35,62,20,white fish; coconut milk; peppers; rice
+D01,Baked Chicken Thighs & Roasted Veg,dinner,American,,610,44,44,24,chicken; sweet potato; broccoli
+D02,Shrimp & Veg Stir-Fry with Rice,dinner,Asian,,560,34,72,10,shrimp; broccoli; soy; rice
+D03,Miso-Glazed Salmon & Soba,dinner,Japanese,,640,42,66,18,salmon; miso; soba noodles; scallion
+D04,Tofu Katsu Curry & Rice,dinner,Japanese,vegan,700,30,104,18,tofu; curry; rice
+D05,Quiche Lorraine & Side Greens,dinner,French,,620,28,44,34,eggs; bacon; cheese; pastry
+D06,Ratatouille & Herbed Couscous,dinner,French,vegan,520,14,84,12,eggplant; zucchini; tomato; couscous
+D07,Banku with Grilled Tilapia & Shito,dinner,African,,720,44,96,16,fermented corn dough; tilapia; shito
+D08,Groundnut Soup & Rice Balls,dinner,African,,780,36,78,32,peanut stew; chicken/fish; omo tuo
+D09,Grilled Picanha with Farofa & Salad,dinner,Brazilian,,740,48,48,32,beef; cassava flour; lettuce; tomato
+D10,Moqueca de Camarão (Shrimp Stew) & Rice,dinner,Brazilian,,650,38,64,22,shrimps; coconut milk; peppers; rice
+S01,Apple & Peanut Butter,snack,American,vegan,220,6,28,10,apple; peanut butter
+S02,Hummus & Carrots,snack,Mediterranean,vegan,180,6,22,8,hummus; carrots
+S03,Dark Chocolate (2 squares) & Almonds,snack,American,vegan,210,5,16,14,dark chocolate; almonds
+S04,Edamame (Steamed),snack,Japanese,vegan,190,17,16,6,edamame; salt
+S05,Yogurt with Honey,snack,American,vegetarian,160,12,22,3,yogurt; honey
+S06,Pão de Queijo (2 pcs),snack,Brazilian,,230,9,20,11,cheese bread
+S07,Plantain Chips (Baked),snack,African,vegan,200,2,40,6,plantain
+S08,Fruit Cup (Seasonal),snack,American,vegan,120,2,30,0,mixed fruit
+INB01,Masala Oats with Veggies,breakfast,Indian,"vegetarian, halal, kosher",360,12,58,9,oats; carrots; peas; spices
+INL01,Chana Masala with Basmati Rice,lunch,Indian,"vegan, halal, kosher",610,20,98,10,chickpeas; tomato; spices; rice
+IND01,Tandoori Chicken with Roti & Salad,dinner,Indian,halal,650,45,62,18,chicken; yogurt; spices; roti; salad
+INS01,Masala Chai & Mixed Nuts,snack,Indian,"vegetarian, halal, kosher",220,7,22,12,tea; milk; nuts; spices
+MXB01,Huevos Rancheros (Light),breakfast,Mexican,,420,22,46,16,eggs; tortilla; beans; salsa
+MXL01,Chicken Burrito Bowl (Brown Rice),lunch,Mexican,halal,640,42,78,16,chicken; rice; beans; salsa; corn
+MXD01,Veggie Fajitas with Guacamole,dinner,Mexican,"vegan, halal, kosher",560,16,74,20,peppers; onions; tortilla; avocado
+MEB01,Labneh with Za’atar & Pita,brunch,Middle Eastern,"vegetarian, halal, kosher",480,18,56,18,labneh; pita; za'atar; olive oil
+MEL01,Chicken Shawarma Bowl,lunch,Middle Eastern,halal,620,38,60,22,chicken; rice; salad; tahini
+MED01,Mujadara (Lentils & Rice) + Salad,dinner,Middle Eastern,"vegan, halal, kosher",540,20,92,10,lentils; rice; onions; salad
+MES01,Dates & Walnuts,snack,Middle Eastern,"vegan, halal, kosher",200,4,34,8,dates; walnuts
+ITL01,Grilled Chicken Pesto Pasta (Whole Wheat),lunch,Italian,halal,680,40,84,22,chicken; pasta; pesto; tomato
+ITD01,Minestrone with Parmesan & Bread,dinner,Italian,"vegetarian, halal, kosher",560,22,82,14,vegetable soup; beans; bread; parmesan
+ITS01,Caprese Skewers,snack,Italian,"vegetarian, halal, kosher",180,10,8,10,mozzarella; tomato; basil
+THL01,Tofu Pad Thai (Light Sauce),lunch,Thai,"vegan, halal, kosher",590,24,92,14,rice noodles; tofu; peanuts
+THD01,Green Curry with Chicken & Jasmine Rice,dinner,Thai,halal,700,38,90,20,chicken; coconut; curry; rice
+CHL01,Mapo Tofu (Veg) with Rice,lunch,Chinese,"vegan, halal, kosher",560,24,78,16,tofu; chili bean paste; rice
+CHD01,Ginger-Garlic Stir-Fry Shrimp & Veg + Rice,dinner,Chinese,,620,36,82,14,shrimp; broccoli; ginger; rice
+GRB01,"Greek Omelette (Spinach, Feta)",breakfast,Greek,"vegetarian, halal, kosher",390,24,18,24,eggs; spinach; feta
+GRL01,Falafel Bowl with Tahini,lunch,Greek,"vegan, halal, kosher",600,20,86,18,falafel; bulgur; salad; tahini
+GRD01,"Salmon with Lemon, Orzo & Greens",dinner,Greek,"halal, kosher",650,38,70,20,salmon; orzo; lemon; spinach
+ETL01,Misir Wot (Red Lentil Stew) with Injera,lunch,Ethiopian,"vegan, halal, kosher",580,22,94,8,lentils; berbere; injera
+ETD01,Doro Wat (Chicken Stew) with Injera,dinner,Ethiopian,halal,680,42,78,18,chicken; berbere; injera
+NAB01,Blueberry Pancakes (Light Syrup),breakfast,American,vegetarian,420,10,72,10,pancakes; blueberries; syrup
+NAL01,Turkey & Avocado Sandwich,lunch,American,,520,32,48,18,turkey; whole wheat; avocado; lettuce
+NAD01,BBQ Chicken with Corn & Slaw,dinner,American,,650,40,70,18,chicken; corn; slaw; BBQ sauce
+NAS01,Trail Mix (nuts & dried fruit),snack,American,vegan,220,6,20,14,nuts; raisins
+CAB01,Oatmeal with Maple & Walnuts,breakfast,Canadian,vegetarian,380,10,56,12,oats; maple syrup; walnuts
+CAL01,Lentil & Barley Soup,lunch,Canadian,"vegan, halal, kosher",420,20,68,6,lentils; barley; veg
+CAD01,Cedar-Plank Salmon & Wild Rice,dinner,Canadian,,620,38,62,20,salmon; wild rice; lemon
+CRB01,Ackee & Saltfish with Bammy,breakfast,Caribbean,,520,28,56,20,ackee; saltfish; cassava bread
+CRL01,Jerk Chicken with Rice & Peas,lunch,Caribbean,,700,44,90,20,chicken; kidney beans; rice
+CRD01,Callaloo Stew & Plantain,dinner,Caribbean,"vegan, halal, kosher",560,14,92,16,callaloo; plantain; coconut
+SAB01,Arepa with Egg & Cheese,breakfast,South American,,480,20,54,20,arepa; egg; cheese
+SAL01,Peruvian Chicken with Green Sauce & Quinoa,lunch,South American,,660,42,66,22,chicken; quinoa; aji verde
+SAD01,Chimichurri Steak & Roasted Potatoes,dinner,South American,,740,46,52,34,beef; potatoes; chimichurri
+EUB01,Muesli with Skyr & Fruit,breakfast,European,vegetarian,380,24,48,8,skyr; muesli; fruit
+EUL01,Spanish Tortilla & Salad,lunch,European,"vegetarian, halal, kosher",560,22,46,28,egg; potato; onion
+EUD01,Grilled Hake with Patatas Bravas (Light),dinner,European,,610,36,66,18,fish; potatoes; tomato
+UKB01,Beans on Toast,breakfast,British,vegetarian,420,18,66,8,baked beans; wholemeal toast
+UKL01,Chicken Tikka Wrap (Light),lunch,British,halal,560,36,58,16,chicken; wrap; tikka; salad
+UKD01,Shepherd’s Pie (Lean) & Greens,dinner,British,,640,34,70,20,minced lamb/beef; potato; peas
+EEB01,Buckwheat Kasha with Mushrooms,breakfast,Eastern European,"vegan, halal, kosher",380,12,64,8,buckwheat; mushrooms; onions
+EEL01,Borscht with Rye Bread & Yogurt,lunch,Eastern European,"vegetarian, halal, kosher",520,16,70,14,beet soup; rye; yogurt
+EED01,Chicken Paprikash & Noodles (Light),dinner,Eastern European,,650,38,66,22,chicken; paprika; noodles
+AFB01,Mandazi & Masala Tea,breakfast,East African,,500,8,64,22,fried dough; tea
+AFL01,Ugali with Sukuma Wiki,lunch,East African,"vegan, halal, kosher",600,14,102,10,maize meal; collard greens
+AFD01,Nyama Choma with Kachumbari,dinner,East African,,700,42,40,32,grilled beef; tomato salad
+AFW01,Couscous with Seven Vegetables,dinner,North African,"vegan, halal, kosher",560,16,92,10,couscous; vegetables
+AFN01,Chicken Tagine & Couscous,dinner,North African,halal,680,38,78,20,chicken; olives; lemon; couscous
+AFS01,Pap with Chakalaka,lunch,Southern African,"vegan, halal, kosher",580,12,104,8,maize; veg relish
+AFW02,Bunny Chow (Beans),lunch,Southern African,"vegan, halal, kosher",640,22,102,12,bread bowl; beans curry
+AFN02,Efo Riro with Brown Rice,dinner,West African,,640,32,76,20,spinach stew; fish/meat; rice
+AFN03,Suya-Spiced Chicken & Millet,dinner,West African,,660,42,68,18,chicken; suya spice; millet
+MEB02,Shakshuka with Whole Wheat Pita,breakfast,Middle Eastern,"vegetarian, halal, kosher",480,22,44,20,eggs; tomato; peppers; pita
+MEL02,Freekeh Pilaf with Roast Chicken,lunch,Middle Eastern,halal,650,42,70,18,freekeh; chicken; veg
+MED02,Stuffed Grape Leaves & Yogurt,dinner,Middle Eastern,"vegetarian, halal, kosher",560,16,84,14,rice; grape leaves; yogurt
+INB02,Idli with Sambar,breakfast,Indian,"vegan, halal, kosher",420,14,84,6,rice cakes; lentil stew
+INL02,Rajma (Kidney Beans) & Rice,lunch,Indian,"vegan, halal, kosher",620,20,102,8,beans; rice; spices
+IND02,Fish Curry with Brown Rice,dinner,Indian,"halal, kosher",640,36,72,18,fish; curry; rice
+SEB01,Congee with Egg & Scallion,breakfast,Southeast Asian,,380,14,64,6,rice porridge; egg
+SEL01,Vietnamese Grilled Pork Rice Bowl (Light),lunch,Southeast Asian,,620,30,86,16,pork; rice; herbs
+SED01,Nasi Goreng (Veg),dinner,Southeast Asian,"vegetarian, halal, kosher",600,18,92,14,fried rice; veg; egg
+CHB02,Jook with Chicken & Ginger,breakfast,Chinese,,400,20,64,8,congee; chicken; ginger
+CHL02,Beef & Broccoli with Rice (Light),lunch,Chinese,,620,36,78,16,beef; broccoli; rice
+CHD02,Steamed Fish with Soy & Rice,dinner,Chinese,,560,36,70,10,fish; soy; rice
+JPB01,Tamago Kake Gohan + Miso Soup,breakfast,Japanese,,420,18,62,10,egg; rice; miso
+JPL01,Chicken Karaage Bowl (Light),lunch,Japanese,,640,36,72,22,fried chicken; rice; cabbage
+JPD01,Yakisoba with Vegetables,dinner,Japanese,,600,18,90,14,noodles; veg; sauce
+KRB01,Gimbap (Veg) & Fruit,breakfast,Korean,"vegetarian, halal, kosher",420,10,70,10,rice roll; veg
+KRL01,Bulgogi Beef Rice Bowl (Light),lunch,Korean,,640,34,80,18,beef; rice; veg
+KRD01,Kimchi Jjigae & Rice,dinner,Korean,,560,26,68,18,kimchi stew; tofu; pork (optional)
+THB01,Sticky Rice with Mango (Light),breakfast,Thai,"vegetarian, halal, kosher",420,6,82,8,sticky rice; mango; coconut
+OCB01,Avocado & Vegemite Toast,breakfast,Australian,"vegan, halal, kosher",360,8,42,16,toast; avocado; vegemite
+OCL01,Grilled Barramundi & Sweet Potato,lunch,Australian,,620,38,60,18,fish; sweet potato; greens
+OCD01,Kangaroo Stir-Fry & Brown Rice (Alt: beef),dinner,Australian,,640,40,72,16,lean meat; veg; rice
+S09,Banana & Almond Butter,snack,Global,vegan,210,5,26,12,banana; almond butter
+S10,Cottage Cheese & Pineapple,snack,Global,vegetarian,180,18,16,4,cottage cheese; pineapple
+S11,Roasted Chickpeas (Spiced),snack,Global,"vegan, halal, kosher",190,10,24,6,chickpeas; spices

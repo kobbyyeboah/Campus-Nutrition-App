@@ -1,0 +1,876 @@
+meal_id,name,meal_type,cuisine,dietary_tags,calories,protein_g,carbs_g,fat_g,ingredients
+G1000,West African Beans with Rice & Tomato (Peanut Sauce),lunch,West African,"halal, kosher, vegan, vegetarian",630,25,101,18,rice; beans; tomato; peanut sauce
+G1001,West African Chicken with Rice & Cabbage (Peanut Sauce),breakfast,West African,halal,378,28,36,13,rice; chicken; cabbage; peanut sauce
+G1002,West African Fish with Yam & Okra (Herb-Lemon),breakfast,West African,"halal, kosher",303,22,37,6,yam; fish; okra; herb-lemon
+G1003,West African Fish with Millet & Cabbage (Herb-Lemon),breakfast,West African,"halal, kosher",294,24,30,7,millet; fish; cabbage; herb-lemon
+G1004,West African Fish with Rice & Cabbage (Chili-Garlic),brunch,West African,"halal, kosher",392,31,48,7,rice; fish; cabbage; chili-garlic
+G1005,West African Beans with Yam & Okra (Peanut Sauce),brunch,West African,"halal, kosher, vegan, vegetarian",524,20,87,13,yam; beans; okra; peanut sauce
+G1006,West African Beans with Plantain & Onion (Peanut Sauce),lunch,West African,"halal, kosher, vegan, vegetarian",665,23,119,17,plantain; beans; onion; peanut sauce
+G1007,West African Lamb with Rice & Okra (Herb-Lemon),dinner,West African,,575,35,54,25,rice; lamb; okra; herb-lemon
+G1008,West African Fish with Plantain & Okra (Peanut Sauce),brunch,West African,"halal, kosher",516,33,60,17,plantain; fish; okra; peanut sauce
+G1009,West African Chicken with Plantain & Tomato (Peanut Sauce),dinner,West African,halal,650,45,75,22,plantain; chicken; tomato; peanut sauce
+G1010,West African Beans with Millet & Tomato (Chili-Garlic),lunch,West African,"halal, kosher, vegan, vegetarian",510,22,98,6,millet; beans; tomato; chili-garlic
+G1011,West African Chicken with Plantain & Tomato (Herb-Lemon),lunch,West African,halal,510,40,68,10,plantain; chicken; tomato; herb-lemon
+G1012,West African Lamb with Yam & Cabbage (Chili-Garlic),dinner,West African,,600,34,69,22,yam; lamb; cabbage; chili-garlic
+G1013,West African Beans with Yam & Okra (Peanut Sauce),snack,West African,"halal, kosher, vegan, vegetarian",393,15,65,10,yam; beans; okra; peanut sauce
+G1014,West African Lamb with Plantain & Onion (Peanut Sauce),dinner,West African,,745,37,79,36,plantain; lamb; onion; peanut sauce
+G1015,West African Fish with Plantain & Cabbage (Chili-Garlic),brunch,West African,"halal, kosher",408,29,60,6,plantain; fish; cabbage; chili-garlic
+G1016,West African Fish with Millet & Onion (Peanut Sauce),dinner,West African,"halal, kosher",645,45,62,25,millet; fish; onion; peanut sauce
+G1017,West African Lamb with Plantain & Cabbage (Chili-Garlic),brunch,West African,,480,26,60,17,plantain; lamb; cabbage; chili-garlic
+G1018,West African Lamb with Yam & Okra (Peanut Sauce),brunch,West African,,588,31,55,28,yam; lamb; okra; peanut sauce
+G1019,West African Fish with Yam & Cabbage (Herb-Lemon),dinner,West African,"halal, kosher",500,38,62,10,yam; fish; cabbage; herb-lemon
+G1020,West African Lamb with Millet & Onion (Herb-Lemon),breakfast,West African,,357,21,33,16,millet; lamb; onion; herb-lemon
+G1021,West African Chicken with Rice & Onion (Herb-Lemon),dinner,West African,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1022,West African Lamb with Plantain & Tomato (Chili-Garlic),lunch,West African,,600,32,75,22,plantain; lamb; tomato; chili-garlic
+G1023,West African Fish with Plantain & Okra (Herb-Lemon),breakfast,West African,"halal, kosher",303,22,40,6,plantain; fish; okra; herb-lemon
+G1024,West African Fish with Yam & Onion (Peanut Sauce),brunch,West African,"halal, kosher",524,33,58,17,yam; fish; onion; peanut sauce
+G1025,East African Beef with Millet & Tomato (Peanut Sauce),lunch,East African,,700,43,58,35,millet; beef; tomato; peanut sauce
+G1026,East African Beans with Rice & Cabbage (Tomato Sauce),breakfast,East African,"halal, kosher, vegan, vegetarian",306,13,61,3,rice; beans; cabbage; tomato sauce
+G1027,East African Beef with Millet & Kale (Peanut Sauce),brunch,East African,,564,36,46,28,millet; beef; kale; peanut sauce
+G1028,East African Chicken with Millet & Cabbage (Peanut Sauce),dinner,East African,halal,640,50,58,25,millet; chicken; cabbage; peanut sauce
+G1029,East African Beans with Ugali & Onion (Tomato Sauce),snack,East African,"halal, kosher, vegan, vegetarian",339,12,67,3,ugali; beans; onion; tomato sauce
+G1030,East African Chicken with Millet & Tomato (Peanut Sauce),snack,East African,halal,384,29,34,15,millet; chicken; tomato; peanut sauce
+G1031,East African Beans with Millet & Onion (Peanut Sauce),snack,East African,"halal, kosher, vegan, vegetarian",393,16,61,12,millet; beans; onion; peanut sauce
+G1032,East African Beef with Ugali & Tomato (Tomato Sauce),breakfast,East African,,366,22,41,12,ugali; beef; tomato; tomato sauce
+G1033,East African Fish with Ugali & Cabbage (Tomato Sauce),lunch,East African,"halal, kosher",540,40,69,10,ugali; fish; cabbage; tomato sauce
+G1034,East African Beef with Millet & Cabbage (Tomato Sauce),breakfast,East African,,348,24,36,13,millet; beef; cabbage; tomato sauce
+G1035,East African Beef with Rice & Cabbage (Peanut Sauce),snack,East African,,414,25,36,19,rice; beef; cabbage; peanut sauce
+G1036,East African Fish with Ugali & Cabbage (Peanut Sauce),dinner,East African,"halal, kosher",660,44,67,23,ugali; fish; cabbage; peanut sauce
+G1037,East African Lentils with Rice & Cabbage (Tomato Sauce),brunch,East African,"halal, kosher, vegan, vegetarian",416,20,82,3,rice; lentils; cabbage; tomato sauce
+G1038,East African Beans with Rice & Onion (Peanut Sauce),breakfast,East African,"halal, kosher, vegan, vegetarian",387,15,63,10,rice; beans; onion; peanut sauce
+G1039,East African Beef with Millet & Kale (Tomato Sauce),lunch,East African,,585,41,60,22,millet; beef; kale; tomato sauce
+G1040,East African Beef with Rice & Cabbage (Tomato Sauce),lunch,East African,,570,38,63,20,rice; beef; cabbage; tomato sauce
+G1041,East African Chicken with Rice & Onion (Tomato Sauce),breakfast,East African,halal,315,25,40,6,rice; chicken; onion; tomato sauce
+G1042,East African Beef with Ugali & Onion (Tomato Sauce),brunch,East African,,500,29,58,16,ugali; beef; onion; tomato sauce
+G1043,East African Beef with Millet & Kale (Tomato Sauce),breakfast,East African,,351,24,36,13,millet; beef; kale; tomato sauce
+G1044,East African Lentils with Rice & Cabbage (Peanut Sauce),breakfast,East African,"halal, kosher, vegan, vegetarian",384,18,60,10,rice; lentils; cabbage; peanut sauce
+G1045,East African Lentils with Ugali & Kale (Peanut Sauce),snack,East African,"halal, kosher, vegan, vegetarian",411,18,64,10,ugali; lentils; kale; peanut sauce
+G1046,East African Beans with Rice & Onion (Peanut Sauce),brunch,East African,"halal, kosher, vegan, vegetarian",516,20,84,14,rice; beans; onion; peanut sauce
+G1047,East African Chicken with Rice & Kale (Tomato Sauce),breakfast,East African,halal,309,27,37,6,rice; chicken; kale; tomato sauce
+G1048,East African Beef with Ugali & Onion (Tomato Sauce),dinner,East African,,625,37,73,20,ugali; beef; onion; tomato sauce
+G1049,East African Beef with Millet & Cabbage (Tomato Sauce),breakfast,East African,,348,24,36,13,millet; beef; cabbage; tomato sauce
+G1050,North African Lamb with Bread & Zucchini (Curry),lunch,North African,,610,38,42,32,bread; lamb; zucchini; curry
+G1051,North African Lamb with Bread & Onion (Tahini),snack,North African,,399,24,25,22,bread; lamb; onion; tahini
+G1052,North African Chickpeas with Couscous & Onion (Tahini),breakfast,North African,"halal, kosher, vegan, vegetarian",387,15,56,11,couscous; chickpeas; onion; tahini
+G1053,North African Fish with Barley & Carrots (Tahini),lunch,North African,"halal, kosher",615,43,58,23,barley; fish; carrots; tahini
+G1054,North African Fish with Couscous & Zucchini (Curry),dinner,North African,"halal, kosher",570,43,57,17,couscous; fish; zucchini; curry
+G1055,North African Chickpeas with Barley & Zucchini (Curry),dinner,North African,"halal, kosher, vegan, vegetarian",580,20,94,13,barley; chickpeas; zucchini; curry
+G1056,North African Chicken with Bread & Carrots (Tahini),breakfast,North African,halal,351,29,25,14,bread; chicken; carrots; tahini
+G1057,North African Lamb with Barley & Zucchini (Curry),brunch,North African,,520,28,46,24,barley; lamb; zucchini; curry
+G1058,North African Fish with Barley & Carrots (Herb-Lemon),dinner,North African,"halal, kosher",495,38,57,11,barley; fish; carrots; herb-lemon
+G1059,North African Fish with Bread & Onion (Tahini),dinner,North African,"halal, kosher",575,45,43,24,bread; fish; onion; tahini
+G1060,North African Fish with Bread & Onion (Curry),lunch,North African,"halal, kosher",535,41,47,18,bread; fish; onion; curry
+G1061,North African Fish with Couscous & Carrots (Curry),snack,North African,"halal, kosher",351,25,36,10,couscous; fish; carrots; curry
+G1062,North African Fish with Couscous & Zucchini (Tahini),dinner,North African,"halal, kosher",610,47,53,23,couscous; fish; zucchini; tahini
+G1063,North African Lamb with Barley & Onion (Tahini),brunch,North African,,564,31,47,29,barley; lamb; onion; tahini
+G1064,North African Chickpeas with Bread & Zucchini (Curry),dinner,North African,"halal, kosher, vegan, vegetarian",540,22,78,14,bread; chickpeas; zucchini; curry
+G1065,North African Fish with Barley & Carrots (Curry),breakfast,North African,"halal, kosher",345,23,37,10,barley; fish; carrots; curry
+G1066,North African Fish with Couscous & Carrots (Tahini),lunch,North African,"halal, kosher",625,46,57,23,couscous; fish; carrots; tahini
+G1067,North African Chickpeas with Bread & Onion (Curry),lunch,North African,"halal, kosher, vegan, vegetarian",555,21,83,14,bread; chickpeas; onion; curry
+G1068,North African Lamb with Bread & Onion (Curry),breakfast,North African,,375,22,28,19,bread; lamb; onion; curry
+G1069,North African Lamb with Bread & Zucchini (Curry),dinner,North African,,610,38,42,32,bread; lamb; zucchini; curry
+G1070,North African Chicken with Barley & Zucchini (Curry),breakfast,North African,halal,342,26,34,10,barley; chicken; zucchini; curry
+G1071,North African Chicken with Bread & Zucchini (Tahini),dinner,North African,halal,570,50,38,24,bread; chicken; zucchini; tahini
+G1072,North African Lamb with Barley & Carrots (Curry),dinner,North African,,665,35,62,31,barley; lamb; carrots; curry
+G1073,North African Chickpeas with Couscous & Carrots (Curry),snack,North African,"halal, kosher, vegan, vegetarian",363,13,58,7,couscous; chickpeas; carrots; curry
+G1074,North African Chickpeas with Barley & Onion (Tahini),dinner,North African,"halal, kosher, vegan, vegetarian",635,23,95,19,barley; chickpeas; onion; tahini
+G1075,Southern African Beef with Potatoes & Onion (Tomato Sauce),dinner,Southern African,,595,38,67,19,potatoes; beef; onion; tomato sauce
+G1076,Southern African Chicken with Maize & Cabbage (Tomato Sauce),lunch,Southern African,halal,310,40,19,9,maize; chicken; cabbage; tomato sauce
+G1077,Southern African Chicken with Millet & Tomato (Tomato Sauce),dinner,Southern African,halal,520,45,60,12,millet; chicken; tomato; tomato sauce
+G1078,Southern African Chicken with Bread & Tomato (Chili-Garlic),brunch,Southern African,halal,368,35,36,8,bread; chicken; tomato; chili-garlic
+G1079,Southern African Chicken with Potatoes & Onion (Chili-Garlic),dinner,Southern African,halal,525,43,65,8,potatoes; chicken; onion; chili-garlic
+G1080,Southern African Chicken with Barley & Cabbage (Tomato Sauce),dinner,Southern African,halal,510,44,63,10,barley; chicken; cabbage; tomato sauce
+G1081,Southern African Beef with Potatoes & Onion (Chili-Garlic),dinner,Southern African,,585,37,65,18,potatoes; beef; onion; chili-garlic
+G1082,Southern African Chicken with Barley & Tomato (Chili-Garlic),breakfast,Southern African,halal,300,25,36,5,barley; chicken; tomato; chili-garlic
+G1083,Southern African Beef with Barley & Tomato (Tomato Sauce),lunch,Southern African,,570,37,63,20,barley; beef; tomato; tomato sauce
+G1084,Southern African Beef with Millet & Onion (Tomato Sauce),brunch,Southern African,,476,31,51,17,millet; beef; onion; tomato sauce
+G1085,Southern African Beans with Maize & Tomato (Chili-Garlic),lunch,Southern African,"halal, kosher, vegan, vegetarian",300,16,57,3,maize; beans; tomato; chili-garlic
+G1086,Southern African Beans with Maize & Tomato (Chili-Garlic),dinner,Southern African,"halal, kosher, vegan, vegetarian",300,16,57,3,maize; beans; tomato; chili-garlic
+G1087,Southern African Chicken with Potatoes & Onion (Chili-Garlic),dinner,Southern African,halal,525,43,65,8,potatoes; chicken; onion; chili-garlic
+G1088,Southern African Chicken with Bread & Onion (Chili-Garlic),lunch,Southern African,halal,475,44,49,10,bread; chicken; onion; chili-garlic
+G1089,Southern African Beans with Bread & Onion (Chili-Garlic),dinner,Southern African,"halal, kosher, vegan, vegetarian",475,22,89,5,bread; beans; onion; chili-garlic
+G1090,Southern African Chicken with Maize & Tomato (Tomato Sauce),lunch,Southern African,halal,310,39,19,9,maize; chicken; tomato; tomato sauce
+G1091,Southern African Beans with Barley & Onion (Chili-Garlic),lunch,Southern African,"halal, kosher, vegan, vegetarian",515,20,105,4,barley; beans; onion; chili-garlic
+G1092,Southern African Beans with Millet & Cabbage (Chili-Garlic),lunch,Southern African,"halal, kosher, vegan, vegetarian",510,23,98,6,millet; beans; cabbage; chili-garlic
+G1093,Southern African Beans with Bread & Cabbage (Chili-Garlic),dinner,Southern African,"halal, kosher, vegan, vegetarian",460,23,85,5,bread; beans; cabbage; chili-garlic
+G1094,Southern African Chicken with Barley & Cabbage (Tomato Sauce),lunch,Southern African,halal,510,44,63,10,barley; chicken; cabbage; tomato sauce
+G1095,Southern African Beef with Bread & Cabbage (Tomato Sauce),dinner,Southern African,,530,40,47,21,bread; beef; cabbage; tomato sauce
+G1096,Southern African Beans with Millet & Cabbage (Chili-Garlic),breakfast,Southern African,"halal, kosher, vegan, vegetarian",306,13,58,3,millet; beans; cabbage; chili-garlic
+G1097,Southern African Beef with Barley & Onion (Chili-Garlic),lunch,Southern African,,575,36,65,19,barley; beef; onion; chili-garlic
+G1098,Southern African Beef with Bread & Onion (Tomato Sauce),lunch,Southern African,,545,39,51,21,bread; beef; onion; tomato sauce
+G1099,Southern African Chicken with Maize & Cabbage (Tomato Sauce),dinner,Southern African,halal,310,40,19,9,maize; chicken; cabbage; tomato sauce
+G1100,Mediterranean Fish with Barley & Eggplant (Tahini),dinner,Mediterranean,"halal, kosher",605,43,56,23,barley; fish; eggplant; tahini
+G1101,Mediterranean Lentils with Couscous & Tomato (Yogurt Sauce),snack,Mediterranean,"halal, kosher, vegan, vegetarian",324,18,57,3,couscous; lentils; tomato; yogurt sauce
+G1102,Mediterranean Lentils with Pasta & Eggplant (Yogurt Sauce),dinner,Mediterranean,"halal, kosher, vegan, vegetarian",565,32,99,7,pasta; lentils; eggplant; yogurt sauce
+G1103,Mediterranean Chicken with Barley & Eggplant (Yogurt Sauce),dinner,Mediterranean,halal,525,46,58,12,barley; chicken; eggplant; yogurt sauce
+G1104,Mediterranean Beans with Bread & Eggplant (Yogurt Sauce),lunch,Mediterranean,"halal, kosher, vegan, vegetarian",485,26,82,8,bread; beans; eggplant; yogurt sauce
+G1105,Mediterranean Lentils with Pasta & Tomato (Pesto),lunch,Mediterranean,"halal, kosher, vegan, vegetarian",640,30,96,18,pasta; lentils; tomato; pesto
+G1106,Mediterranean Beans with Pasta & Eggplant (Herb-Lemon),brunch,Mediterranean,"halal, kosher, vegan, vegetarian",420,19,76,5,pasta; beans; eggplant; herb-lemon
+G1107,Mediterranean Lentils with Bread & Eggplant (Tahini),breakfast,Mediterranean,"halal, kosher, vegan, vegetarian",351,18,48,10,bread; lentils; eggplant; tahini
+G1108,Mediterranean Lentils with Couscous & Spinach (Pesto),dinner,Mediterranean,"halal, kosher, vegan, vegetarian",620,32,92,17,couscous; lentils; spinach; pesto
+G1109,Mediterranean Fish with Barley & Tomato (Yogurt Sauce),lunch,Mediterranean,"halal, kosher",510,42,57,12,barley; fish; tomato; yogurt sauce
+G1110,Mediterranean Lentils with Couscous & Spinach (Herb-Lemon),lunch,Mediterranean,"halal, kosher, vegan, vegetarian",510,30,91,5,couscous; lentils; spinach; herb-lemon
+G1111,Mediterranean Lentils with Pasta & Spinach (Tahini),snack,Mediterranean,"halal, kosher, vegan, vegetarian",390,21,56,10,pasta; lentils; spinach; tahini
+G1112,Mediterranean Lentils with Pasta & Spinach (Herb-Lemon),lunch,Mediterranean,"halal, kosher, vegan, vegetarian",530,31,93,6,pasta; lentils; spinach; herb-lemon
+G1113,Mediterranean Chicken with Barley & Spinach (Tahini),lunch,Mediterranean,halal,610,50,53,23,barley; chicken; spinach; tahini
+G1114,Mediterranean Lentils with Couscous & Eggplant (Herb-Lemon),snack,Mediterranean,"halal, kosher, vegan, vegetarian",309,16,56,3,couscous; lentils; eggplant; herb-lemon
+G1115,Mediterranean Chicken with Barley & Spinach (Tahini),breakfast,Mediterranean,halal,366,30,31,13,barley; chicken; spinach; tahini
+G1116,Mediterranean Beans with Barley & Tomato (Yogurt Sauce),breakfast,Mediterranean,"halal, kosher, vegan, vegetarian",312,14,58,4,barley; beans; tomato; yogurt sauce
+G1117,Mediterranean Beans with Barley & Spinach (Pesto),lunch,Mediterranean,"halal, kosher, vegan, vegetarian",600,25,93,18,barley; beans; spinach; pesto
+G1118,Mediterranean Fish with Barley & Eggplant (Herb-Lemon),dinner,Mediterranean,"halal, kosher",485,38,55,11,barley; fish; eggplant; herb-lemon
+G1119,Mediterranean Chicken with Pasta & Eggplant (Herb-Lemon),snack,Mediterranean,halal,315,27,33,7,pasta; chicken; eggplant; herb-lemon
+G1120,Mediterranean Fish with Couscous & Tomato (Tahini),dinner,Mediterranean,"halal, kosher",610,46,54,23,couscous; fish; tomato; tahini
+G1121,Mediterranean Chicken with Bread & Tomato (Yogurt Sauce),dinner,Mediterranean,halal,480,48,41,13,bread; chicken; tomato; yogurt sauce
+G1122,Mediterranean Lentils with Bread & Eggplant (Pesto),dinner,Mediterranean,"halal, kosher, vegan, vegetarian",575,28,80,18,bread; lentils; eggplant; pesto
+G1123,Mediterranean Fish with Bread & Tomato (Pesto),dinner,Mediterranean,"halal, kosher",550,42,39,24,bread; fish; tomato; pesto
+G1124,Mediterranean Beans with Couscous & Eggplant (Yogurt Sauce),breakfast,Mediterranean,"halal, kosher, vegan, vegetarian",321,16,58,4,couscous; beans; eggplant; yogurt sauce
+G1125,Middle Eastern Chicken with Bulgur & Onion (Tahini),lunch,Middle Eastern,halal,425,43,15,22,bulgur; chicken; onion; tahini
+G1126,Middle Eastern Lentils with Bread & Tomato (Herb-Lemon),dinner,Middle Eastern,"halal, kosher, vegan, vegetarian",460,26,78,6,bread; lentils; tomato; herb-lemon
+G1127,Middle Eastern Lentils with Bread & Peppers (Herb-Lemon),dinner,Middle Eastern,"halal, kosher, vegan, vegetarian",470,27,81,6,bread; lentils; peppers; herb-lemon
+G1128,Middle Eastern Chicken with Bread & Peppers (Yogurt Sauce),lunch,Middle Eastern,halal,490,49,44,13,bread; chicken; peppers; yogurt sauce
+G1129,Middle Eastern Chickpeas with Bread & Onion (Yogurt Sauce),breakfast,Middle Eastern,"halal, kosher, vegan, vegetarian",303,14,48,5,bread; chickpeas; onion; yogurt sauce
+G1130,Middle Eastern Lentils with Bread & Peppers (Yogurt Sauce),breakfast,Middle Eastern,"halal, kosher, vegan, vegetarian",300,18,50,4,bread; lentils; peppers; yogurt sauce
+G1131,Middle Eastern Fish with Bread & Onion (Tahini),lunch,Middle Eastern,"halal, kosher",575,45,43,24,bread; fish; onion; tahini
+G1132,Middle Eastern Lamb with Couscous & Peppers (Herb-Lemon),brunch,Middle Eastern,,472,30,44,20,couscous; lamb; peppers; herb-lemon
+G1133,Middle Eastern Fish with Couscous & Tomato (Yogurt Sauce),lunch,Middle Eastern,"halal, kosher",520,45,56,12,couscous; fish; tomato; yogurt sauce
+G1134,Middle Eastern Chickpeas with Bulgur & Onion (Yogurt Sauce),dinner,Middle Eastern,"halal, kosher, vegan, vegetarian",345,18,53,7,bulgur; chickpeas; onion; yogurt sauce
+G1135,Middle Eastern Fish with Bread & Cabbage (Herb-Lemon),dinner,Middle Eastern,"halal, kosher",440,41,38,12,bread; fish; cabbage; herb-lemon
+G1136,Middle Eastern Chicken with Bulgur & Onion (Herb-Lemon),breakfast,Middle Eastern,halal,183,22,8,6,bulgur; chicken; onion; herb-lemon
+G1137,Middle Eastern Chickpeas with Bulgur & Peppers (Yogurt Sauce),lunch,Middle Eastern,"halal, kosher, vegan, vegetarian",340,19,52,7,bulgur; chickpeas; peppers; yogurt sauce
+G1138,Middle Eastern Fish with Rice & Onion (Yogurt Sauce),dinner,Middle Eastern,"halal, kosher",525,42,61,12,rice; fish; onion; yogurt sauce
+G1139,Middle Eastern Lentils with Bread & Cabbage (Yogurt Sauce),dinner,Middle Eastern,"halal, kosher, vegan, vegetarian",490,31,81,7,bread; lentils; cabbage; yogurt sauce
+G1140,Middle Eastern Chickpeas with Bread & Cabbage (Yogurt Sauce),lunch,Middle Eastern,"halal, kosher, vegan, vegetarian",490,25,77,9,bread; chickpeas; cabbage; yogurt sauce
+G1141,Middle Eastern Fish with Bread & Cabbage (Tahini),dinner,Middle Eastern,"halal, kosher",560,46,39,24,bread; fish; cabbage; tahini
+G1142,Middle Eastern Fish with Bulgur & Tomato (Herb-Lemon),breakfast,Middle Eastern,"halal, kosher",168,20,6,6,bulgur; fish; tomato; herb-lemon
+G1143,Middle Eastern Lamb with Bulgur & Onion (Herb-Lemon),lunch,Middle Eastern,,385,30,14,24,bulgur; lamb; onion; herb-lemon
+G1144,Middle Eastern Chicken with Bread & Onion (Yogurt Sauce),lunch,Middle Eastern,halal,495,48,45,13,bread; chicken; onion; yogurt sauce
+G1145,Middle Eastern Fish with Bulgur & Tomato (Herb-Lemon),brunch,Middle Eastern,"halal, kosher",224,27,8,8,bulgur; fish; tomato; herb-lemon
+G1146,Middle Eastern Chicken with Bread & Tomato (Herb-Lemon),lunch,Middle Eastern,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1147,Middle Eastern Chickpeas with Bulgur & Tomato (Tahini),brunch,Middle Eastern,"halal, kosher, vegan, vegetarian",336,15,37,14,bulgur; chickpeas; tomato; tahini
+G1148,Middle Eastern Chickpeas with Couscous & Peppers (Yogurt Sauce),lunch,Middle Eastern,"halal, kosher, vegan, vegetarian",550,26,95,8,couscous; chickpeas; peppers; yogurt sauce
+G1149,Middle Eastern Fish with Rice & Peppers (Tahini),breakfast,Middle Eastern,"halal, kosher",366,26,34,13,rice; fish; peppers; tahini
+G1150,Indian Chickpeas with Barley & Spinach (Peanut Sauce),dinner,Indian,"halal, kosher, vegan, vegetarian",640,26,95,19,barley; chickpeas; spinach; peanut sauce
+G1151,Indian Paneer with Rice & Tomato (Peanut Sauce),lunch,Indian,"halal, kosher, vegetarian",670,29,69,33,rice; paneer; tomato; peanut sauce
+G1152,Indian Paneer with Rice & Spinach (Peanut Sauce),snack,Indian,"halal, kosher, vegetarian",402,19,40,19,rice; paneer; spinach; peanut sauce
+G1153,Indian Fish with Roti & Onion (Yogurt Sauce),dinner,Indian,"halal, kosher",495,43,49,14,roti; fish; onion; yogurt sauce
+G1154,Indian Fish with Millet & Onion (Yogurt Sauce),snack,Indian,"halal, kosher",321,26,34,8,millet; fish; onion; yogurt sauce
+G1155,Indian Fish with Rice & Spinach (Curry),lunch,Indian,"halal, kosher",560,42,57,17,rice; fish; spinach; curry
+G1156,Indian Tofu with Millet & Spinach (Curry),lunch,Indian,"halal, kosher, vegan, vegetarian",540,32,60,21,millet; tofu; spinach; curry
+G1157,Indian Paneer with Rice & Spinach (Yogurt Sauce),brunch,Indian,"halal, kosher, vegetarian",448,24,50,17,rice; paneer; spinach; yogurt sauce
+G1158,Indian Lentils with Barley & Spinach (Curry),lunch,Indian,"halal, kosher, vegan, vegetarian",580,28,97,11,barley; lentils; spinach; curry
+G1159,Indian Tofu with Millet & Onion (Curry),brunch,Indian,"halal, kosher, vegan, vegetarian",444,23,52,16,millet; tofu; onion; curry
+G1160,Indian Tofu with Millet & Tomato (Yogurt Sauce),dinner,Indian,"halal, kosher, vegan, vegetarian",490,32,60,16,millet; tofu; tomato; yogurt sauce
+G1161,Indian Tofu with Roti & Tomato (Yogurt Sauce),breakfast,Indian,"halal, kosher, vegan, vegetarian",270,18,30,9,roti; tofu; tomato; yogurt sauce
+G1162,Indian Chicken with Rice & Tomato (Yogurt Sauce),dinner,Indian,halal,520,46,57,12,rice; chicken; tomato; yogurt sauce
+G1163,Indian Chickpeas with Millet & Spinach (Yogurt Sauce),lunch,Indian,"halal, kosher, vegan, vegetarian",540,27,88,10,millet; chickpeas; spinach; yogurt sauce
+G1164,Indian Lentils with Barley & Onion (Yogurt Sauce),dinner,Indian,"halal, kosher, vegan, vegetarian",545,28,101,6,barley; lentils; onion; yogurt sauce
+G1165,Indian Chickpeas with Rice & Okra (Peanut Sauce),breakfast,Indian,"halal, kosher, vegan, vegetarian",387,14,58,11,rice; chickpeas; okra; peanut sauce
+G1166,Indian Paneer with Rice & Spinach (Peanut Sauce),brunch,Indian,"halal, kosher, vegetarian",536,25,53,26,rice; paneer; spinach; peanut sauce
+G1167,Indian Paneer with Rice & Onion (Peanut Sauce),dinner,Indian,"halal, kosher, vegetarian",685,29,73,33,rice; paneer; onion; peanut sauce
+G1168,Indian Paneer with Millet & Onion (Peanut Sauce),dinner,Indian,"halal, kosher, vegetarian",695,31,70,35,millet; paneer; onion; peanut sauce
+G1169,Indian Chickpeas with Rice & Okra (Yogurt Sauce),dinner,Indian,"halal, kosher, vegan, vegetarian",535,23,93,8,rice; chickpeas; okra; yogurt sauce
+G1170,Indian Paneer with Rice & Okra (Yogurt Sauce),lunch,Indian,"halal, kosher, vegetarian",565,29,65,22,rice; paneer; okra; yogurt sauce
+G1171,Indian Tofu with Millet & Onion (Peanut Sauce),dinner,Indian,"halal, kosher, vegan, vegetarian",615,33,68,27,millet; tofu; onion; peanut sauce
+G1172,Indian Lentils with Rice & Okra (Yogurt Sauce),breakfast,Indian,"halal, kosher, vegan, vegetarian",321,17,58,3,rice; lentils; okra; yogurt sauce
+G1173,Indian Fish with Barley & Spinach (Peanut Sauce),breakfast,Indian,"halal, kosher",372,27,35,13,barley; fish; spinach; peanut sauce
+G1174,Indian Chickpeas with Barley & Spinach (Curry),dinner,Indian,"halal, kosher, vegan, vegetarian",580,22,93,13,barley; chickpeas; spinach; curry
+G1175,Pakistani Chickpeas with Roti & Spinach (Curry),lunch,Pakistani,"halal, kosher, vegan, vegetarian",550,23,81,15,roti; chickpeas; spinach; curry
+G1176,Pakistani Lentils with Rice & Tomato (Yogurt Sauce),brunch,Pakistani,"halal, kosher, vegan, vegetarian",424,22,77,4,rice; lentils; tomato; yogurt sauce
+G1177,Pakistani Lamb with Rice & Tomato (Curry),breakfast,Pakistani,,390,21,35,18,rice; lamb; tomato; curry
+G1178,Pakistani Lamb with Rice & Spinach (Yogurt Sauce),lunch,Pakistani,,600,41,55,26,rice; lamb; spinach; yogurt sauce
+G1179,Pakistani Chickpeas with Rice & Onion (Yogurt Sauce),snack,Pakistani,"halal, kosher, vegan, vegetarian",327,13,58,4,rice; chickpeas; onion; yogurt sauce
+G1180,Pakistani Chickpeas with Roti & Tomato (Yogurt Sauce),lunch,Pakistani,"halal, kosher, vegan, vegetarian",500,23,81,10,roti; chickpeas; tomato; yogurt sauce
+G1181,Pakistani Chickpeas with Rice & Spinach (Curry),brunch,Pakistani,"halal, kosher, vegan, vegetarian",464,17,74,10,rice; chickpeas; spinach; curry
+G1182,Pakistani Chickpeas with Roti & Tomato (Yogurt Sauce),dinner,Pakistani,"halal, kosher, vegan, vegetarian",500,23,81,10,roti; chickpeas; tomato; yogurt sauce
+G1183,Pakistani Lentils with Roti & Onion (Yogurt Sauce),dinner,Pakistani,"halal, kosher, vegan, vegetarian",515,29,89,8,roti; lentils; onion; yogurt sauce
+G1184,Pakistani Fish with Roti & Tomato (Yogurt Sauce),dinner,Pakistani,"halal, kosher",480,43,45,14,roti; fish; tomato; yogurt sauce
+G1185,Pakistani Chickpeas with Roti & Tomato (Curry),lunch,Pakistani,"halal, kosher, vegan, vegetarian",550,20,83,15,roti; chickpeas; tomato; curry
+G1186,Pakistani Fish with Rice & Tomato (Curry),snack,Pakistani,"halal, kosher",336,23,35,10,rice; fish; tomato; curry
+G1187,Pakistani Chicken with Roti & Tomato (Yogurt Sauce),dinner,Pakistani,halal,490,47,45,14,roti; chicken; tomato; yogurt sauce
+G1188,Pakistani Chickpeas with Roti & Onion (Curry),dinner,Pakistani,"halal, kosher, vegan, vegetarian",565,20,87,15,roti; chickpeas; onion; curry
+G1189,Pakistani Lamb with Rice & Onion (Yogurt Sauce),lunch,Pakistani,,615,38,61,26,rice; lamb; onion; yogurt sauce
+G1190,Pakistani Chicken with Roti & Onion (Yogurt Sauce),dinner,Pakistani,halal,505,47,49,14,roti; chicken; onion; yogurt sauce
+G1191,Pakistani Chickpeas with Rice & Onion (Curry),breakfast,Pakistani,"halal, kosher, vegan, vegetarian",357,11,59,7,rice; chickpeas; onion; curry
+G1192,Pakistani Lentils with Roti & Onion (Yogurt Sauce),breakfast,Pakistani,"halal, kosher, vegan, vegetarian",309,17,53,4,roti; lentils; onion; yogurt sauce
+G1193,Pakistani Fish with Roti & Tomato (Yogurt Sauce),lunch,Pakistani,"halal, kosher",480,43,45,14,roti; fish; tomato; yogurt sauce
+G1194,Pakistani Fish with Roti & Spinach (Curry),lunch,Pakistani,"halal, kosher",530,43,45,19,roti; fish; spinach; curry
+G1195,Pakistani Lamb with Roti & Onion (Curry),brunch,Pakistani,,508,28,40,26,roti; lamb; onion; curry
+G1196,Pakistani Chicken with Rice & Tomato (Curry),lunch,Pakistani,halal,570,43,59,17,rice; chicken; tomato; curry
+G1197,Pakistani Chicken with Rice & Tomato (Curry),dinner,Pakistani,halal,570,43,59,17,rice; chicken; tomato; curry
+G1198,Pakistani Chickpeas with Roti & Spinach (Curry),brunch,Pakistani,"halal, kosher, vegan, vegetarian",440,18,64,12,roti; chickpeas; spinach; curry
+G1199,Pakistani Lamb with Rice & Spinach (Curry),lunch,Pakistani,,650,38,57,31,rice; lamb; spinach; curry
+G1200,Bangladeshi Lentils with Rice & Tomato (Curry),lunch,Bangladeshi,"halal, kosher, vegan, vegetarian",580,25,99,11,rice; lentils; tomato; curry
+G1201,Bangladeshi Chicken with Rice & Tomato (Curry),brunch,Bangladeshi,halal,456,34,47,13,rice; chicken; tomato; curry
+G1202,Bangladeshi Chickpeas with Rice & Onion (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",595,19,99,13,rice; chickpeas; onion; curry
+G1203,Bangladeshi Chickpeas with Rice & Onion (Curry),breakfast,Bangladeshi,"halal, kosher, vegan, vegetarian",357,11,59,7,rice; chickpeas; onion; curry
+G1204,Bangladeshi Chickpeas with Rice & Spinach (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",580,22,93,13,rice; chickpeas; spinach; curry
+G1205,Bangladeshi Lentils with Rice & Tomato (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",580,25,99,11,rice; lentils; tomato; curry
+G1206,Bangladeshi Fish with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1207,Bangladeshi Chicken with Rice & Tomato (Curry),brunch,Bangladeshi,halal,456,34,47,13,rice; chicken; tomato; curry
+G1208,Bangladeshi Lentils with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher, vegan, vegetarian",595,25,103,11,rice; lentils; onion; curry
+G1209,Bangladeshi Fish with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1210,Bangladeshi Fish with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1211,Bangladeshi Chickpeas with Rice & Tomato (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",580,19,95,13,rice; chickpeas; tomato; curry
+G1212,Bangladeshi Chickpeas with Rice & Onion (Curry),breakfast,Bangladeshi,"halal, kosher, vegan, vegetarian",357,11,59,7,rice; chickpeas; onion; curry
+G1213,Bangladeshi Chicken with Rice & Tomato (Curry),dinner,Bangladeshi,halal,570,43,59,17,rice; chicken; tomato; curry
+G1214,Bangladeshi Fish with Rice & Spinach (Curry),dinner,Bangladeshi,"halal, kosher",560,42,57,17,rice; fish; spinach; curry
+G1215,Bangladeshi Chickpeas with Rice & Spinach (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",580,22,93,13,rice; chickpeas; spinach; curry
+G1216,Bangladeshi Chicken with Rice & Tomato (Curry),breakfast,Bangladeshi,halal,342,25,35,10,rice; chicken; tomato; curry
+G1217,Bangladeshi Fish with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1218,Bangladeshi Lentils with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher, vegan, vegetarian",595,25,103,11,rice; lentils; onion; curry
+G1219,Bangladeshi Chickpeas with Rice & Onion (Curry),lunch,Bangladeshi,"halal, kosher, vegan, vegetarian",595,19,99,13,rice; chickpeas; onion; curry
+G1220,Bangladeshi Fish with Rice & Tomato (Curry),breakfast,Bangladeshi,"halal, kosher",336,23,35,10,rice; fish; tomato; curry
+G1221,Bangladeshi Lentils with Rice & Tomato (Curry),breakfast,Bangladeshi,"halal, kosher, vegan, vegetarian",348,15,59,6,rice; lentils; tomato; curry
+G1222,Bangladeshi Lentils with Rice & Tomato (Curry),lunch,Bangladeshi,"halal, kosher, vegan, vegetarian",580,25,99,11,rice; lentils; tomato; curry
+G1223,Bangladeshi Chickpeas with Rice & Spinach (Curry),dinner,Bangladeshi,"halal, kosher, vegan, vegetarian",580,22,93,13,rice; chickpeas; spinach; curry
+G1224,Bangladeshi Lentils with Rice & Tomato (Curry),brunch,Bangladeshi,"halal, kosher, vegan, vegetarian",464,20,79,8,rice; lentils; tomato; curry
+G1225,Sri Lankan Lentils with Rice & Spinach (Curry),snack,Sri Lankan,"halal, kosher, vegan, vegetarian",348,16,58,6,rice; lentils; spinach; curry
+G1226,Sri Lankan Tofu with Rice & Spinach (Curry),brunch,Sri Lankan,"halal, kosher, vegan, vegetarian",424,24,50,15,rice; tofu; spinach; curry
+G1227,Sri Lankan Fish with Rice & Tomato (Curry),lunch,Sri Lankan,"halal, kosher",560,39,59,17,rice; fish; tomato; curry
+G1228,Sri Lankan Fish with Rice & Onion (Curry),snack,Sri Lankan,"halal, kosher",345,23,37,10,rice; fish; onion; curry
+G1229,Sri Lankan Lentils with Rice & Spinach (Curry),lunch,Sri Lankan,"halal, kosher, vegan, vegetarian",580,28,97,11,rice; lentils; spinach; curry
+G1230,Sri Lankan Chicken with Rice & Onion (Curry),brunch,Sri Lankan,halal,468,34,50,13,rice; chicken; onion; curry
+G1231,Sri Lankan Fish with Rice & Spinach (Curry),dinner,Sri Lankan,"halal, kosher",560,42,57,17,rice; fish; spinach; curry
+G1232,Sri Lankan Lentils with Rice & Spinach (Curry),lunch,Sri Lankan,"halal, kosher, vegan, vegetarian",580,28,97,11,rice; lentils; spinach; curry
+G1233,Sri Lankan Tofu with Rice & Onion (Curry),brunch,Sri Lankan,"halal, kosher, vegan, vegetarian",436,21,55,15,rice; tofu; onion; curry
+G1234,Sri Lankan Tofu with Rice & Tomato (Curry),dinner,Sri Lankan,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1235,Sri Lankan Fish with Rice & Onion (Curry),lunch,Sri Lankan,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1236,Sri Lankan Fish with Rice & Tomato (Curry),lunch,Sri Lankan,"halal, kosher",560,39,59,17,rice; fish; tomato; curry
+G1237,Sri Lankan Tofu with Rice & Onion (Curry),lunch,Sri Lankan,"halal, kosher, vegan, vegetarian",545,27,69,19,rice; tofu; onion; curry
+G1238,Sri Lankan Lentils with Rice & Onion (Curry),breakfast,Sri Lankan,"halal, kosher, vegan, vegetarian",357,15,61,6,rice; lentils; onion; curry
+G1239,Sri Lankan Lentils with Rice & Tomato (Curry),breakfast,Sri Lankan,"halal, kosher, vegan, vegetarian",348,15,59,6,rice; lentils; tomato; curry
+G1240,Sri Lankan Fish with Rice & Onion (Curry),lunch,Sri Lankan,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1241,Sri Lankan Tofu with Rice & Tomato (Curry),dinner,Sri Lankan,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1242,Sri Lankan Tofu with Rice & Tomato (Curry),lunch,Sri Lankan,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1243,Sri Lankan Lentils with Rice & Tomato (Curry),lunch,Sri Lankan,"halal, kosher, vegan, vegetarian",580,25,99,11,rice; lentils; tomato; curry
+G1244,Sri Lankan Fish with Rice & Spinach (Curry),dinner,Sri Lankan,"halal, kosher",560,42,57,17,rice; fish; spinach; curry
+G1245,Sri Lankan Lentils with Rice & Spinach (Curry),breakfast,Sri Lankan,"halal, kosher, vegan, vegetarian",348,16,58,6,rice; lentils; spinach; curry
+G1246,Sri Lankan Fish with Rice & Tomato (Curry),lunch,Sri Lankan,"halal, kosher",560,39,59,17,rice; fish; tomato; curry
+G1247,Sri Lankan Fish with Rice & Tomato (Curry),dinner,Sri Lankan,"halal, kosher",560,39,59,17,rice; fish; tomato; curry
+G1248,Sri Lankan Chicken with Rice & Onion (Curry),lunch,Sri Lankan,halal,585,43,63,17,rice; chicken; onion; curry
+G1249,Sri Lankan Lentils with Rice & Onion (Curry),brunch,Sri Lankan,"halal, kosher, vegan, vegetarian",476,20,82,8,rice; lentils; onion; curry
+G1250,Chinese Fish with Noodles & Peppers (Chili-Garlic),breakfast,Chinese,"halal, kosher",318,25,39,6,noodles; fish; peppers; chili-garlic
+G1251,Chinese Fish with Rice & Zucchini (Soy-Ginger),dinner,Chinese,"halal, kosher",500,42,56,10,rice; fish; zucchini; soy-ginger
+G1252,Chinese Tofu with Noodles & Zucchini (Soy-Ginger),breakfast,Chinese,"halal, kosher, vegan, vegetarian",300,19,38,7,noodles; tofu; zucchini; soy-ginger
+G1253,Chinese Fish with Rice & Mushrooms (Soy-Ginger),breakfast,Chinese,"halal, kosher",297,26,32,6,rice; fish; mushrooms; soy-ginger
+G1254,Chinese Chicken with Rice & Peppers (Chili-Garlic),breakfast,Chinese,halal,306,25,38,5,rice; chicken; peppers; chili-garlic
+G1255,Chinese Beef with Noodles & Zucchini (Chili-Garlic),lunch,Chinese,,590,40,62,20,noodles; beef; zucchini; chili-garlic
+G1256,Chinese Chicken with Rice & Peppers (Soy-Ginger),dinner,Chinese,halal,520,46,60,10,rice; chicken; peppers; soy-ginger
+G1257,Chinese Chicken with Rice & Zucchini (Chili-Garlic),dinner,Chinese,halal,500,43,60,9,rice; chicken; zucchini; chili-garlic
+G1258,Chinese Fish with Noodles & Mushrooms (Chili-Garlic),dinner,Chinese,"halal, kosher",515,44,60,10,noodles; fish; mushrooms; chili-garlic
+G1259,Chinese Tofu with Rice & Mushrooms (Soy-Ginger),brunch,Chinese,"halal, kosher, vegan, vegetarian",372,25,48,9,rice; tofu; mushrooms; soy-ginger
+G1260,Chinese Fish with Noodles & Zucchini (Soy-Ginger),brunch,Chinese,"halal, kosher",424,36,46,8,noodles; fish; zucchini; soy-ginger
+G1261,Chinese Chicken with Rice & Peppers (Chili-Garlic),brunch,Chinese,halal,408,34,51,7,rice; chicken; peppers; chili-garlic
+G1262,Chinese Tofu with Rice & Zucchini (Chili-Garlic),snack,Chinese,"halal, kosher, vegan, vegetarian",276,16,39,6,rice; tofu; zucchini; chili-garlic
+G1263,Chinese Shrimp with Noodles & Peppers (Soy-Ginger),breakfast,Chinese,"halal, kosher",312,24,37,4,noodles; shrimp; peppers; soy-ginger
+G1264,Chinese Fish with Rice & Zucchini (Soy-Ginger),lunch,Chinese,"halal, kosher",500,42,56,10,rice; fish; zucchini; soy-ginger
+G1265,Chinese Shrimp with Rice & Broccoli (Chili-Garlic),lunch,Chinese,"halal, kosher",495,37,65,6,rice; shrimp; broccoli; chili-garlic
+G1266,Chinese Fish with Noodles & Mushrooms (Teriyaki),snack,Chinese,"halal, kosher",327,26,39,6,noodles; fish; mushrooms; teriyaki
+G1267,Chinese Tofu with Noodles & Broccoli (Chili-Garlic),lunch,Chinese,"halal, kosher, vegan, vegetarian",515,32,73,13,noodles; tofu; broccoli; chili-garlic
+G1268,Chinese Beef with Noodles & Mushrooms (Teriyaki),breakfast,Chinese,,369,25,39,12,noodles; beef; mushrooms; teriyaki
+G1269,Chinese Shrimp with Rice & Broccoli (Soy-Ginger),snack,Chinese,"halal, kosher",303,24,36,4,rice; shrimp; broccoli; soy-ginger
+G1270,Chinese Fish with Noodles & Broccoli (Chili-Garlic),lunch,Chinese,"halal, kosher",545,44,67,11,noodles; fish; broccoli; chili-garlic
+G1271,Chinese Beef with Noodles & Zucchini (Soy-Ginger),dinner,Chinese,,600,43,58,21,noodles; beef; zucchini; soy-ginger
+G1272,Chinese Fish with Rice & Peppers (Chili-Garlic),breakfast,Chinese,"halal, kosher",300,23,38,5,rice; fish; peppers; chili-garlic
+G1273,Chinese Beef with Rice & Broccoli (Soy-Ginger),lunch,Chinese,,595,42,61,21,rice; beef; broccoli; soy-ginger
+G1274,Chinese Fish with Rice & Peppers (Teriyaki),brunch,Chinese,"halal, kosher",424,31,56,7,rice; fish; peppers; teriyaki
+G1275,Japanese Shrimp with Noodles & Mushrooms (Teriyaki),breakfast,Japanese,"halal, kosher",315,24,39,3,noodles; shrimp; mushrooms; teriyaki
+G1276,Japanese Tofu with Noodles & Cabbage (Herb-Lemon),lunch,Japanese,"halal, kosher, vegan, vegetarian",480,30,62,14,noodles; tofu; cabbage; herb-lemon
+G1277,Japanese Tofu with Noodles & Spinach (Teriyaki),breakfast,Japanese,"halal, kosher, vegan, vegetarian",312,19,43,7,noodles; tofu; spinach; teriyaki
+G1278,Japanese Tofu with Rice & Spinach (Herb-Lemon),breakfast,Japanese,"halal, kosher, vegan, vegetarian",270,17,34,7,rice; tofu; spinach; herb-lemon
+G1279,Japanese Tofu with Noodles & Cabbage (Teriyaki),breakfast,Japanese,"halal, kosher, vegan, vegetarian",312,18,45,7,noodles; tofu; cabbage; teriyaki
+G1280,Japanese Eggs with Rice & Mushrooms (Teriyaki),dinner,Japanese,"halal, kosher, vegetarian",465,23,66,11,rice; eggs; mushrooms; teriyaki
+G1281,Japanese Shrimp with Rice & Mushrooms (Teriyaki),lunch,Japanese,"halal, kosher",495,37,64,5,rice; shrimp; mushrooms; teriyaki
+G1282,Japanese Eggs with Noodles & Cabbage (Soy-Ginger),breakfast,Japanese,"halal, kosher, vegetarian",288,16,36,7,noodles; eggs; cabbage; soy-ginger
+G1283,Japanese Chicken with Noodles & Mushrooms (Teriyaki),lunch,Japanese,halal,555,48,66,10,noodles; chicken; mushrooms; teriyaki
+G1284,Japanese Shrimp with Rice & Spinach (Teriyaki),breakfast,Japanese,"halal, kosher",300,22,39,3,rice; shrimp; spinach; teriyaki
+G1285,Japanese Tofu with Rice & Spinach (Herb-Lemon),lunch,Japanese,"halal, kosher, vegan, vegetarian",450,29,58,13,rice; tofu; spinach; herb-lemon
+G1286,Japanese Eggs with Noodles & Cabbage (Teriyaki),lunch,Japanese,"halal, kosher, vegetarian",500,24,71,12,noodles; eggs; cabbage; teriyaki
+G1287,Japanese Tofu with Rice & Cabbage (Teriyaki),lunch,Japanese,"halal, kosher, vegan, vegetarian",490,27,73,11,rice; tofu; cabbage; teriyaki
+G1288,Japanese Tofu with Noodles & Mushrooms (Teriyaki),dinner,Japanese,"halal, kosher, vegan, vegetarian",515,32,72,12,noodles; tofu; mushrooms; teriyaki
+G1289,Japanese Tofu with Rice & Cabbage (Teriyaki),snack,Japanese,"halal, kosher, vegan, vegetarian",294,16,43,6,rice; tofu; cabbage; teriyaki
+G1290,Japanese Tofu with Noodles & Mushrooms (Teriyaki),dinner,Japanese,"halal, kosher, vegan, vegetarian",515,32,72,12,noodles; tofu; mushrooms; teriyaki
+G1291,Japanese Eggs with Rice & Mushrooms (Soy-Ginger),dinner,Japanese,"halal, kosher, vegetarian",445,26,56,12,rice; eggs; mushrooms; soy-ginger
+G1292,Japanese Tofu with Noodles & Cabbage (Teriyaki),lunch,Japanese,"halal, kosher, vegan, vegetarian",520,30,75,12,noodles; tofu; cabbage; teriyaki
+G1293,Japanese Shrimp with Rice & Mushrooms (Herb-Lemon),dinner,Japanese,"halal, kosher",455,37,51,7,rice; shrimp; mushrooms; herb-lemon
+G1294,Japanese Fish with Noodles & Cabbage (Herb-Lemon),breakfast,Japanese,"halal, kosher",306,25,33,7,noodles; fish; cabbage; herb-lemon
+G1295,Japanese Fish with Noodles & Cabbage (Soy-Ginger),snack,Japanese,"halal, kosher",318,27,35,6,noodles; fish; cabbage; soy-ginger
+G1296,Japanese Chicken with Noodles & Mushrooms (Teriyaki),breakfast,Japanese,halal,333,28,39,6,noodles; chicken; mushrooms; teriyaki
+G1297,Japanese Tofu with Rice & Mushrooms (Soy-Ginger),dinner,Japanese,"halal, kosher, vegan, vegetarian",465,32,60,12,rice; tofu; mushrooms; soy-ginger
+G1298,Japanese Fish with Rice & Cabbage (Teriyaki),lunch,Japanese,"halal, kosher",520,39,67,9,rice; fish; cabbage; teriyaki
+G1299,Japanese Shrimp with Rice & Cabbage (Herb-Lemon),dinner,Japanese,"halal, kosher",460,35,54,7,rice; shrimp; cabbage; herb-lemon
+G1300,Korean Fish with Rice & Spinach (Chili-Garlic),lunch,Korean,"halal, kosher",490,41,59,9,rice; fish; spinach; chili-garlic
+G1301,Korean Chicken with Noodles & Spinach (Soy-Ginger),dinner,Korean,halal,540,51,57,11,noodles; chicken; spinach; soy-ginger
+G1302,Korean Chicken with Noodles & Mushrooms (Chili-Garlic),lunch,Korean,halal,525,48,60,10,noodles; chicken; mushrooms; chili-garlic
+G1303,Korean Fish with Noodles & Spinach (Chili-Garlic),lunch,Korean,"halal, kosher",520,44,61,10,noodles; fish; spinach; chili-garlic
+G1304,Korean Chicken with Rice & Mushrooms (Soy-Ginger),snack,Korean,halal,303,28,32,6,rice; chicken; mushrooms; soy-ginger
+G1305,Korean Beef with Noodles & Spinach (Soy-Ginger),lunch,Korean,,600,45,57,21,noodles; beef; spinach; soy-ginger
+G1306,Korean Tofu with Rice & Mushrooms (Soy-Ginger),brunch,Korean,"halal, kosher, vegan, vegetarian",372,25,48,9,rice; tofu; mushrooms; soy-ginger
+G1307,Korean Chicken with Rice & Mushrooms (Chili-Garlic),dinner,Korean,halal,495,45,58,9,rice; chicken; mushrooms; chili-garlic
+G1308,Korean Beef with Noodles & Mushrooms (Chili-Garlic),snack,Korean,,351,25,36,12,noodles; beef; mushrooms; chili-garlic
+G1309,Korean Tofu with Rice & Cabbage (Soy-Ginger),brunch,Korean,"halal, kosher, vegan, vegetarian",376,24,50,9,rice; tofu; cabbage; soy-ginger
+G1310,Korean Tofu with Rice & Cabbage (Soy-Ginger),lunch,Korean,"halal, kosher, vegan, vegetarian",470,30,63,12,rice; tofu; cabbage; soy-ginger
+G1311,Korean Chicken with Noodles & Spinach (Chili-Garlic),breakfast,Korean,halal,318,28,36,6,noodles; chicken; spinach; chili-garlic
+G1312,Korean Beef with Rice & Cabbage (Chili-Garlic),lunch,Korean,,560,37,61,19,rice; beef; cabbage; chili-garlic
+G1313,Korean Fish with Rice & Cabbage (Chili-Garlic),brunch,Korean,"halal, kosher",392,31,48,7,rice; fish; cabbage; chili-garlic
+G1314,Korean Beef with Rice & Cabbage (Chili-Garlic),brunch,Korean,,448,29,48,15,rice; beef; cabbage; chili-garlic
+G1315,Korean Beef with Noodles & Cabbage (Chili-Garlic),lunch,Korean,,590,40,63,20,noodles; beef; cabbage; chili-garlic
+G1316,Korean Chicken with Rice & Spinach (Soy-Ginger),lunch,Korean,halal,510,48,55,10,rice; chicken; spinach; soy-ginger
+G1317,Korean Tofu with Rice & Cabbage (Chili-Garlic),brunch,Korean,"halal, kosher, vegan, vegetarian",368,21,53,8,rice; tofu; cabbage; chili-garlic
+G1318,Korean Tofu with Rice & Cabbage (Soy-Ginger),breakfast,Korean,"halal, kosher, vegan, vegetarian",282,18,37,7,rice; tofu; cabbage; soy-ginger
+G1319,Korean Beef with Noodles & Spinach (Chili-Garlic),lunch,Korean,,590,42,61,20,noodles; beef; spinach; chili-garlic
+G1320,Korean Beef with Noodles & Mushrooms (Soy-Ginger),snack,Korean,,357,27,33,12,noodles; beef; mushrooms; soy-ginger
+G1321,Korean Tofu with Rice & Cabbage (Soy-Ginger),lunch,Korean,"halal, kosher, vegan, vegetarian",470,30,63,12,rice; tofu; cabbage; soy-ginger
+G1322,Korean Chicken with Noodles & Spinach (Chili-Garlic),lunch,Korean,halal,530,48,61,10,noodles; chicken; spinach; chili-garlic
+G1323,Korean Chicken with Noodles & Cabbage (Soy-Ginger),snack,Korean,halal,324,29,35,6,noodles; chicken; cabbage; soy-ginger
+G1324,Korean Beef with Noodles & Mushrooms (Soy-Ginger),dinner,Korean,,595,45,56,21,noodles; beef; mushrooms; soy-ginger
+G1325,Thai Chicken with Rice & Onion (Curry),breakfast,Thai,halal,351,25,37,10,rice; chicken; onion; curry
+G1326,Thai Shrimp with Noodles & Peppers (Soy-Ginger),lunch,Thai,"halal, kosher",520,41,62,7,noodles; shrimp; peppers; soy-ginger
+G1327,Thai Chicken with Noodles & Tomato (Curry),breakfast,Thai,halal,360,27,36,10,noodles; chicken; tomato; curry
+G1328,Thai Fish with Noodles & Onion (Soy-Ginger),brunch,Thai,"halal, kosher",436,35,50,8,noodles; fish; onion; soy-ginger
+G1329,Thai Shrimp with Noodles & Peppers (Curry),lunch,Thai,"halal, kosher",580,39,64,14,noodles; shrimp; peppers; curry
+G1330,Thai Shrimp with Noodles & Peppers (Soy-Ginger),dinner,Thai,"halal, kosher",520,41,62,7,noodles; shrimp; peppers; soy-ginger
+G1331,Thai Tofu with Noodles & Tomato (Curry),lunch,Thai,"halal, kosher, vegan, vegetarian",560,30,67,20,noodles; tofu; tomato; curry
+G1332,Thai Shrimp with Rice & Tomato (Curry),lunch,Thai,"halal, kosher",540,35,59,13,rice; shrimp; tomato; curry
+G1333,Thai Tofu with Noodles & Tomato (Curry),lunch,Thai,"halal, kosher, vegan, vegetarian",560,30,67,20,noodles; tofu; tomato; curry
+G1334,Thai Shrimp with Rice & Tomato (Curry),lunch,Thai,"halal, kosher",540,35,59,13,rice; shrimp; tomato; curry
+G1335,Thai Chicken with Rice & Tomato (Soy-Ginger),brunch,Thai,halal,408,36,45,8,rice; chicken; tomato; soy-ginger
+G1336,Thai Chicken with Rice & Peppers (Soy-Ginger),lunch,Thai,halal,520,46,60,10,rice; chicken; peppers; soy-ginger
+G1337,Thai Chicken with Noodles & Peppers (Peanut Sauce),dinner,Thai,halal,670,51,66,24,noodles; chicken; peppers; peanut sauce
+G1338,Thai Shrimp with Noodles & Onion (Soy-Ginger),brunch,Thai,"halal, kosher",420,32,50,5,noodles; shrimp; onion; soy-ginger
+G1339,Thai Fish with Rice & Onion (Curry),breakfast,Thai,"halal, kosher",345,23,37,10,rice; fish; onion; curry
+G1340,Thai Tofu with Rice & Tomato (Curry),lunch,Thai,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1341,Thai Tofu with Noodles & Peppers (Peanut Sauce),lunch,Thai,"halal, kosher, vegan, vegetarian",630,35,72,26,noodles; tofu; peppers; peanut sauce
+G1342,Thai Fish with Noodles & Tomato (Peanut Sauce),dinner,Thai,"halal, kosher",650,46,63,24,noodles; fish; tomato; peanut sauce
+G1343,Thai Fish with Noodles & Peppers (Soy-Ginger),brunch,Thai,"halal, kosher",432,36,49,8,noodles; fish; peppers; soy-ginger
+G1344,Thai Tofu with Noodles & Peppers (Peanut Sauce),brunch,Thai,"halal, kosher, vegan, vegetarian",504,28,57,20,noodles; tofu; peppers; peanut sauce
+G1345,Thai Tofu with Noodles & Tomato (Curry),dinner,Thai,"halal, kosher, vegan, vegetarian",560,30,67,20,noodles; tofu; tomato; curry
+G1346,Thai Shrimp with Noodles & Tomato (Peanut Sauce),snack,Thai,"halal, kosher",378,25,37,12,noodles; shrimp; tomato; peanut sauce
+G1347,Thai Shrimp with Noodles & Peppers (Soy-Ginger),lunch,Thai,"halal, kosher",520,41,62,7,noodles; shrimp; peppers; soy-ginger
+G1348,Thai Shrimp with Rice & Tomato (Peanut Sauce),dinner,Thai,"halal, kosher",600,39,61,19,rice; shrimp; tomato; peanut sauce
+G1349,Thai Tofu with Rice & Peppers (Curry),breakfast,Thai,"halal, kosher, vegan, vegetarian",324,16,40,11,rice; tofu; peppers; curry
+G1350,Vietnamese Fish with Noodles & Onion (Herb-Lemon),breakfast,Vietnamese,"halal, kosher",315,24,36,7,noodles; fish; onion; herb-lemon
+G1351,Vietnamese Chicken with Rice & Peppers (Soy-Ginger),lunch,Vietnamese,halal,520,46,60,10,rice; chicken; peppers; soy-ginger
+G1352,Vietnamese Shrimp with Noodles & Peppers (Soy-Ginger),snack,Vietnamese,"halal, kosher",312,24,37,4,noodles; shrimp; peppers; soy-ginger
+G1353,Vietnamese Beef with Rice & Peppers (Herb-Lemon),dinner,Vietnamese,,560,37,57,21,rice; beef; peppers; herb-lemon
+G1354,Vietnamese Beef with Noodles & Onion (Herb-Lemon),lunch,Vietnamese,,595,39,60,22,noodles; beef; onion; herb-lemon
+G1355,Vietnamese Fish with Rice & Onion (Herb-Lemon),dinner,Vietnamese,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1356,Vietnamese Tofu with Rice & Cabbage (Herb-Lemon),dinner,Vietnamese,"halal, kosher, vegan, vegetarian",450,27,60,13,rice; tofu; cabbage; herb-lemon
+G1357,Vietnamese Tofu with Rice & Onion (Soy-Ginger),lunch,Vietnamese,"halal, kosher, vegan, vegetarian",485,29,67,12,rice; tofu; onion; soy-ginger
+G1358,Vietnamese Beef with Noodles & Onion (Soy-Ginger),dinner,Vietnamese,,615,42,63,21,noodles; beef; onion; soy-ginger
+G1359,Vietnamese Shrimp with Noodles & Onion (Herb-Lemon),breakfast,Vietnamese,"halal, kosher",303,22,36,4,noodles; shrimp; onion; herb-lemon
+G1360,Vietnamese Shrimp with Rice & Onion (Herb-Lemon),lunch,Vietnamese,"halal, kosher",475,34,58,7,rice; shrimp; onion; herb-lemon
+G1361,Vietnamese Shrimp with Noodles & Cabbage (Herb-Lemon),breakfast,Vietnamese,"halal, kosher",294,22,33,4,noodles; shrimp; cabbage; herb-lemon
+G1362,Vietnamese Beef with Noodles & Onion (Soy-Ginger),breakfast,Vietnamese,,369,25,37,12,noodles; beef; onion; soy-ginger
+G1363,Vietnamese Fish with Rice & Onion (Soy-Ginger),lunch,Vietnamese,"halal, kosher",515,41,61,10,rice; fish; onion; soy-ginger
+G1364,Vietnamese Fish with Noodles & Cabbage (Soy-Ginger),lunch,Vietnamese,"halal, kosher",530,45,59,11,noodles; fish; cabbage; soy-ginger
+G1365,Vietnamese Chicken with Rice & Cabbage (Soy-Ginger),brunch,Vietnamese,halal,408,36,45,8,rice; chicken; cabbage; soy-ginger
+G1366,Vietnamese Beef with Noodles & Peppers (Herb-Lemon),lunch,Vietnamese,,590,40,59,22,noodles; beef; peppers; herb-lemon
+G1367,Vietnamese Tofu with Noodles & Peppers (Herb-Lemon),lunch,Vietnamese,"halal, kosher, vegan, vegetarian",490,30,65,14,noodles; tofu; peppers; herb-lemon
+G1368,Vietnamese Tofu with Rice & Cabbage (Soy-Ginger),dinner,Vietnamese,"halal, kosher, vegan, vegetarian",470,30,63,12,rice; tofu; cabbage; soy-ginger
+G1369,Vietnamese Beef with Noodles & Cabbage (Herb-Lemon),breakfast,Vietnamese,,348,24,33,13,noodles; beef; cabbage; herb-lemon
+G1370,Vietnamese Shrimp with Noodles & Peppers (Herb-Lemon),breakfast,Vietnamese,"halal, kosher",300,22,35,4,noodles; shrimp; peppers; herb-lemon
+G1371,Vietnamese Tofu with Rice & Onion (Soy-Ginger),snack,Vietnamese,"halal, kosher, vegan, vegetarian",291,17,40,7,rice; tofu; onion; soy-ginger
+G1372,Vietnamese Fish with Rice & Onion (Soy-Ginger),breakfast,Vietnamese,"halal, kosher",309,24,36,6,rice; fish; onion; soy-ginger
+G1373,Vietnamese Fish with Noodles & Cabbage (Herb-Lemon),lunch,Vietnamese,"halal, kosher",510,42,56,12,noodles; fish; cabbage; herb-lemon
+G1374,Vietnamese Beef with Noodles & Cabbage (Soy-Ginger),snack,Vietnamese,,360,25,35,12,noodles; beef; cabbage; soy-ginger
+G1375,Indonesian Tempeh with Noodles & Onion (Chili-Garlic),breakfast,Indonesian,"halal, kosher, vegan, vegetarian",327,17,49,7,noodles; tempeh; onion; chili-garlic
+G1376,Indonesian Chicken with Rice & Peppers (Peanut Sauce),brunch,Indonesian,halal,512,38,51,18,rice; chicken; peppers; peanut sauce
+G1377,Indonesian Tempeh with Noodles & Peppers (Peanut Sauce),dinner,Indonesian,"halal, kosher, vegan, vegetarian",670,35,82,26,noodles; tempeh; peppers; peanut sauce
+G1378,Indonesian Fish with Rice & Onion (Chili-Garlic),lunch,Indonesian,"halal, kosher",505,38,65,9,rice; fish; onion; chili-garlic
+G1379,Indonesian Shrimp with Noodles & Peppers (Peanut Sauce),breakfast,Indonesian,"halal, kosher",384,25,39,12,noodles; shrimp; peppers; peanut sauce
+G1380,Indonesian Tempeh with Rice & Peppers (Chili-Garlic),breakfast,Indonesian,"halal, kosher, vegan, vegetarian",306,16,48,6,rice; tempeh; peppers; chili-garlic
+G1381,Indonesian Tofu with Noodles & Cabbage (Chili-Garlic),lunch,Indonesian,"halal, kosher, vegan, vegetarian",490,30,69,12,noodles; tofu; cabbage; chili-garlic
+G1382,Indonesian Chicken with Rice & Cabbage (Chili-Garlic),lunch,Indonesian,halal,500,43,61,9,rice; chicken; cabbage; chili-garlic
+G1383,Indonesian Tofu with Noodles & Onion (Peanut Sauce),dinner,Indonesian,"halal, kosher, vegan, vegetarian",635,34,73,26,noodles; tofu; onion; peanut sauce
+G1384,Indonesian Tofu with Noodles & Peppers (Chili-Garlic),lunch,Indonesian,"halal, kosher, vegan, vegetarian",500,30,72,12,noodles; tofu; peppers; chili-garlic
+G1385,Indonesian Shrimp with Noodles & Peppers (Chili-Garlic),lunch,Indonesian,"halal, kosher",510,38,66,6,noodles; shrimp; peppers; chili-garlic
+G1386,Indonesian Fish with Noodles & Onion (Peanut Sauce),dinner,Indonesian,"halal, kosher",665,46,67,24,noodles; fish; onion; peanut sauce
+G1387,Indonesian Chicken with Noodles & Onion (Chili-Garlic),snack,Indonesian,halal,327,27,40,6,noodles; chicken; onion; chili-garlic
+G1388,Indonesian Chicken with Rice & Onion (Chili-Garlic),brunch,Indonesian,halal,412,33,52,7,rice; chicken; onion; chili-garlic
+G1389,Indonesian Tofu with Noodles & Onion (Peanut Sauce),breakfast,Indonesian,"halal, kosher, vegan, vegetarian",381,20,43,15,noodles; tofu; onion; peanut sauce
+G1390,Indonesian Tofu with Rice & Cabbage (Chili-Garlic),breakfast,Indonesian,"halal, kosher, vegan, vegetarian",276,16,40,6,rice; tofu; cabbage; chili-garlic
+G1391,Indonesian Tempeh with Rice & Onion (Peanut Sauce),lunch,Indonesian,"halal, kosher, vegan, vegetarian",645,31,81,25,rice; tempeh; onion; peanut sauce
+G1392,Indonesian Chicken with Noodles & Onion (Peanut Sauce),lunch,Indonesian,halal,675,50,67,24,noodles; chicken; onion; peanut sauce
+G1393,Indonesian Tempeh with Noodles & Onion (Chili-Garlic),lunch,Indonesian,"halal, kosher, vegan, vegetarian",545,29,83,12,noodles; tempeh; onion; chili-garlic
+G1394,Indonesian Tempeh with Rice & Onion (Chili-Garlic),lunch,Indonesian,"halal, kosher, vegan, vegetarian",515,26,81,11,rice; tempeh; onion; chili-garlic
+G1395,Indonesian Shrimp with Noodles & Peppers (Peanut Sauce),lunch,Indonesian,"halal, kosher",640,43,66,20,noodles; shrimp; peppers; peanut sauce
+G1396,Indonesian Shrimp with Noodles & Peppers (Peanut Sauce),snack,Indonesian,"halal, kosher",384,25,39,12,noodles; shrimp; peppers; peanut sauce
+G1397,Indonesian Fish with Noodles & Onion (Peanut Sauce),snack,Indonesian,"halal, kosher",399,27,40,14,noodles; fish; onion; peanut sauce
+G1398,Indonesian Fish with Noodles & Peppers (Chili-Garlic),dinner,Indonesian,"halal, kosher",530,42,66,10,noodles; fish; peppers; chili-garlic
+G1399,Indonesian Fish with Noodles & Cabbage (Chili-Garlic),lunch,Indonesian,"halal, kosher",520,42,63,10,noodles; fish; cabbage; chili-garlic
+G1400,Malaysian Fish with Noodles & Peppers (Curry),dinner,Malaysian,"halal, kosher",600,43,64,18,noodles; fish; peppers; curry
+G1401,Malaysian Fish with Rice & Onion (Curry),breakfast,Malaysian,"halal, kosher",345,23,37,10,rice; fish; onion; curry
+G1402,Malaysian Tofu with Rice & Tomato (Curry),dinner,Malaysian,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1403,Malaysian Tofu with Noodles & Peppers (Peanut Sauce),snack,Malaysian,"halal, kosher, vegan, vegetarian",378,21,43,15,noodles; tofu; peppers; peanut sauce
+G1404,Malaysian Tofu with Rice & Peppers (Peanut Sauce),brunch,Malaysian,"halal, kosher, vegan, vegetarian",480,25,56,20,rice; tofu; peppers; peanut sauce
+G1405,Malaysian Chicken with Noodles & Tomato (Peanut Sauce),lunch,Malaysian,halal,660,50,63,24,noodles; chicken; tomato; peanut sauce
+G1406,Malaysian Shrimp with Rice & Tomato (Curry),breakfast,Malaysian,"halal, kosher",324,21,35,7,rice; shrimp; tomato; curry
+G1407,Malaysian Fish with Rice & Onion (Curry),lunch,Malaysian,"halal, kosher",575,39,63,17,rice; fish; onion; curry
+G1408,Malaysian Tofu with Rice & Tomato (Peanut Sauce),lunch,Malaysian,"halal, kosher, vegan, vegetarian",590,31,67,25,rice; tofu; tomato; peanut sauce
+G1409,Malaysian Shrimp with Rice & Peppers (Peanut Sauce),snack,Malaysian,"halal, kosher",366,24,38,11,rice; shrimp; peppers; peanut sauce
+G1410,Malaysian Shrimp with Noodles & Peppers (Curry),snack,Malaysian,"halal, kosher",348,23,38,8,noodles; shrimp; peppers; curry
+G1411,Malaysian Fish with Rice & Tomato (Peanut Sauce),dinner,Malaysian,"halal, kosher",620,43,61,23,rice; fish; tomato; peanut sauce
+G1412,Malaysian Fish with Noodles & Onion (Curry),snack,Malaysian,"halal, kosher",363,25,39,10,noodles; fish; onion; curry
+G1413,Malaysian Shrimp with Rice & Onion (Peanut Sauce),dinner,Malaysian,"halal, kosher",615,39,65,19,rice; shrimp; onion; peanut sauce
+G1414,Malaysian Tofu with Noodles & Tomato (Curry),dinner,Malaysian,"halal, kosher, vegan, vegetarian",560,30,67,20,noodles; tofu; tomato; curry
+G1415,Malaysian Chicken with Rice & Tomato (Curry),lunch,Malaysian,halal,570,43,59,17,rice; chicken; tomato; curry
+G1416,Malaysian Tofu with Rice & Tomato (Curry),dinner,Malaysian,"halal, kosher, vegan, vegetarian",530,27,65,19,rice; tofu; tomato; curry
+G1417,Malaysian Chicken with Noodles & Onion (Peanut Sauce),dinner,Malaysian,halal,675,50,67,24,noodles; chicken; onion; peanut sauce
+G1418,Malaysian Shrimp with Rice & Onion (Peanut Sauce),breakfast,Malaysian,"halal, kosher",369,23,39,11,rice; shrimp; onion; peanut sauce
+G1419,Malaysian Tofu with Noodles & Onion (Curry),breakfast,Malaysian,"halal, kosher, vegan, vegetarian",345,18,42,12,noodles; tofu; onion; curry
+G1420,Malaysian Chicken with Noodles & Onion (Curry),snack,Malaysian,halal,369,27,39,10,noodles; chicken; onion; curry
+G1421,Malaysian Chicken with Rice & Onion (Curry),dinner,Malaysian,halal,585,43,63,17,rice; chicken; onion; curry
+G1422,Malaysian Chicken with Noodles & Tomato (Curry),breakfast,Malaysian,halal,360,27,36,10,noodles; chicken; tomato; curry
+G1423,Malaysian Tofu with Rice & Peppers (Curry),lunch,Malaysian,"halal, kosher, vegan, vegetarian",540,28,68,19,rice; tofu; peppers; curry
+G1424,Malaysian Shrimp with Noodles & Tomato (Curry),breakfast,Malaysian,"halal, kosher",342,22,36,8,noodles; shrimp; tomato; curry
+G1425,Filipino Pork with Rice & Green Beans (Soy-Ginger),dinner,Filipino,,585,38,58,22,rice; pork; green beans; soy-ginger
+G1426,Filipino Chicken with Rice & Green Beans (Soy-Ginger),lunch,Filipino,halal,515,46,58,10,rice; chicken; green beans; soy-ginger
+G1427,Filipino Pork with Rice & Tomato (Herb-Lemon),breakfast,Filipino,,336,20,32,13,rice; pork; tomato; herb-lemon
+G1428,Filipino Chicken with Rice & Green Beans (Soy-Ginger),dinner,Filipino,halal,515,46,58,10,rice; chicken; green beans; soy-ginger
+G1429,Filipino Chicken with Rice & Green Beans (Herb-Lemon),dinner,Filipino,halal,495,43,55,11,rice; chicken; green beans; herb-lemon
+G1430,Filipino Pork with Rice & Green Beans (Herb-Lemon),dinner,Filipino,,565,35,55,23,rice; pork; green beans; herb-lemon
+G1431,Filipino Tofu with Rice & Green Beans (Herb-Lemon),lunch,Filipino,"halal, kosher, vegan, vegetarian",455,27,61,13,rice; tofu; green beans; herb-lemon
+G1432,Filipino Fish with Rice & Tomato (Soy-Ginger),dinner,Filipino,"halal, kosher",500,41,57,10,rice; fish; tomato; soy-ginger
+G1433,Filipino Tofu with Rice & Onion (Soy-Ginger),lunch,Filipino,"halal, kosher, vegan, vegetarian",485,29,67,12,rice; tofu; onion; soy-ginger
+G1434,Filipino Chicken with Rice & Onion (Soy-Ginger),lunch,Filipino,halal,525,45,61,10,rice; chicken; onion; soy-ginger
+G1435,Filipino Pork with Rice & Green Beans (Herb-Lemon),brunch,Filipino,,452,28,44,18,rice; pork; green beans; herb-lemon
+G1436,Filipino Tofu with Rice & Onion (Herb-Lemon),lunch,Filipino,"halal, kosher, vegan, vegetarian",465,26,64,13,rice; tofu; onion; herb-lemon
+G1437,Filipino Fish with Rice & Tomato (Soy-Ginger),breakfast,Filipino,"halal, kosher",300,24,34,6,rice; fish; tomato; soy-ginger
+G1438,Filipino Pork with Rice & Green Beans (Soy-Ginger),snack,Filipino,,351,22,34,13,rice; pork; green beans; soy-ginger
+G1439,Filipino Fish with Rice & Onion (Herb-Lemon),dinner,Filipino,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1440,Filipino Pork with Rice & Onion (Herb-Lemon),lunch,Filipino,,575,34,58,23,rice; pork; onion; herb-lemon
+G1441,Filipino Chicken with Rice & Tomato (Herb-Lemon),breakfast,Filipino,halal,294,25,32,6,rice; chicken; tomato; herb-lemon
+G1442,Filipino Pork with Rice & Tomato (Soy-Ginger),lunch,Filipino,,580,37,57,22,rice; pork; tomato; soy-ginger
+G1443,Filipino Tofu with Rice & Green Beans (Soy-Ginger),breakfast,Filipino,"halal, kosher, vegan, vegetarian",285,18,38,7,rice; tofu; green beans; soy-ginger
+G1444,Filipino Tofu with Rice & Onion (Soy-Ginger),brunch,Filipino,"halal, kosher, vegan, vegetarian",388,23,53,9,rice; tofu; onion; soy-ginger
+G1445,Filipino Pork with Rice & Green Beans (Herb-Lemon),lunch,Filipino,,565,35,55,23,rice; pork; green beans; herb-lemon
+G1446,Filipino Fish with Rice & Tomato (Herb-Lemon),brunch,Filipino,"halal, kosher",384,30,43,8,rice; fish; tomato; herb-lemon
+G1447,Filipino Tofu with Rice & Onion (Herb-Lemon),dinner,Filipino,"halal, kosher, vegan, vegetarian",465,26,64,13,rice; tofu; onion; herb-lemon
+G1448,Filipino Tofu with Rice & Green Beans (Herb-Lemon),breakfast,Filipino,"halal, kosher, vegan, vegetarian",273,16,36,7,rice; tofu; green beans; herb-lemon
+G1449,Filipino Tofu with Rice & Green Beans (Herb-Lemon),breakfast,Filipino,"halal, kosher, vegan, vegetarian",273,16,36,7,rice; tofu; green beans; herb-lemon
+G1450,Mexican Beef with Rice & Tomato (Herb-Lemon),dinner,Mexican,,550,36,54,21,rice; beef; tomato; herb-lemon
+G1451,Mexican Beef with Rice & Peppers (Herb-Lemon),breakfast,Mexican,,336,22,34,12,rice; beef; peppers; herb-lemon
+G1452,Mexican Fish with Tortilla & Peppers (Herb-Lemon),dinner,Mexican,"halal, kosher",470,40,45,13,tortilla; fish; peppers; herb-lemon
+G1453,Mexican Fish with Tortilla & Peppers (Herb-Lemon),snack,Mexican,"halal, kosher",282,24,27,7,tortilla; fish; peppers; herb-lemon
+G1454,Mexican Fish with Tortilla & Tomato (Chili-Garlic),brunch,Mexican,"halal, kosher",376,31,39,8,tortilla; fish; tomato; chili-garlic
+G1455,Mexican Chicken with Tortilla & Tomato (Herb-Lemon),lunch,Mexican,halal,470,43,42,13,tortilla; chicken; tomato; herb-lemon
+G1456,Mexican Chicken with Tortilla & Peppers (Chili-Garlic),dinner,Mexican,halal,490,44,52,11,tortilla; chicken; peppers; chili-garlic
+G1457,Mexican Beans with Rice & Peppers (Chili-Garlic),lunch,Mexican,"halal, kosher, vegan, vegetarian",510,21,104,4,rice; beans; peppers; chili-garlic
+G1458,Mexican Shrimp with Tortilla & Tomato (Chili-Garlic),snack,Mexican,"halal, kosher",270,21,29,4,tortilla; shrimp; tomato; chili-garlic
+G1459,Mexican Fish with Tortilla & Peppers (Herb-Lemon),dinner,Mexican,"halal, kosher",470,40,45,13,tortilla; fish; peppers; herb-lemon
+G1460,Mexican Fish with Rice & Onion (Herb-Lemon),dinner,Mexican,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1461,Mexican Tofu with Rice & Tomato (Herb-Lemon),lunch,Mexican,"halal, kosher, vegan, vegetarian",450,26,60,13,rice; tofu; tomato; herb-lemon
+G1462,Mexican Beans with Rice & Peppers (Herb-Lemon),breakfast,Mexican,"halal, kosher, vegan, vegetarian",300,12,58,3,rice; beans; peppers; herb-lemon
+G1463,Mexican Tofu with Tortilla & Peppers (Chili-Garlic),lunch,Mexican,"halal, kosher, vegan, vegetarian",450,28,58,13,tortilla; tofu; peppers; chili-garlic
+G1464,Mexican Beans with Rice & Peppers (Chili-Garlic),breakfast,Mexican,"halal, kosher, vegan, vegetarian",306,12,62,2,rice; beans; peppers; chili-garlic
+G1465,Mexican Tofu with Rice & Peppers (Herb-Lemon),lunch,Mexican,"halal, kosher, vegan, vegetarian",460,27,63,13,rice; tofu; peppers; herb-lemon
+G1466,Mexican Beans with Rice & Tomato (Herb-Lemon),lunch,Mexican,"halal, kosher, vegan, vegetarian",490,20,94,6,rice; beans; tomato; herb-lemon
+G1467,Mexican Beef with Rice & Peppers (Herb-Lemon),lunch,Mexican,,560,37,57,21,rice; beef; peppers; herb-lemon
+G1468,Mexican Tofu with Tortilla & Peppers (Chili-Garlic),breakfast,Mexican,"halal, kosher, vegan, vegetarian",270,16,34,7,tortilla; tofu; peppers; chili-garlic
+G1469,Mexican Chicken with Tortilla & Tomato (Chili-Garlic),snack,Mexican,halal,288,25,29,6,tortilla; chicken; tomato; chili-garlic
+G1470,Mexican Chicken with Tortilla & Onion (Chili-Garlic),dinner,Mexican,halal,495,43,53,11,tortilla; chicken; onion; chili-garlic
+G1471,Mexican Beans with Rice & Peppers (Herb-Lemon),breakfast,Mexican,"halal, kosher, vegan, vegetarian",300,12,58,3,rice; beans; peppers; herb-lemon
+G1472,Mexican Chicken with Tortilla & Onion (Herb-Lemon),dinner,Mexican,halal,485,43,46,13,tortilla; chicken; onion; herb-lemon
+G1473,Mexican Tofu with Rice & Tomato (Chili-Garlic),breakfast,Mexican,"halal, kosher, vegan, vegetarian",276,15,40,6,rice; tofu; tomato; chili-garlic
+G1474,Mexican Beef with Rice & Peppers (Chili-Garlic),lunch,Mexican,,570,37,64,19,rice; beef; peppers; chili-garlic
+G1475,Peruvian Fish with Rice & Onion (Herb-Lemon),lunch,Peruvian,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1476,Peruvian Chicken with Potatoes & Onion (Herb-Lemon),brunch,Peruvian,halal,412,34,46,8,potatoes; chicken; onion; herb-lemon
+G1477,Peruvian Fish with Rice & Onion (Herb-Lemon),lunch,Peruvian,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1478,Peruvian Chicken with Quinoa & Tomato (Herb-Lemon),dinner,Peruvian,halal,510,46,49,14,quinoa; chicken; tomato; herb-lemon
+G1479,Peruvian Tofu with Quinoa & Tomato (Herb-Lemon),lunch,Peruvian,"halal, kosher, vegan, vegetarian",470,30,55,16,quinoa; tofu; tomato; herb-lemon
+G1480,Peruvian Tofu with Rice & Onion (Herb-Lemon),dinner,Peruvian,"halal, kosher, vegan, vegetarian",465,26,64,13,rice; tofu; onion; herb-lemon
+G1481,Peruvian Chicken with Rice & Tomato (Herb-Lemon),lunch,Peruvian,halal,490,42,54,11,rice; chicken; tomato; herb-lemon
+G1482,Peruvian Tofu with Quinoa & Onion (Herb-Lemon),snack,Peruvian,"halal, kosher, vegan, vegetarian",291,18,35,9,quinoa; tofu; onion; herb-lemon
+G1483,Peruvian Beef with Quinoa & Tomato (Herb-Lemon),snack,Peruvian,,342,24,29,14,quinoa; beef; tomato; herb-lemon
+G1484,Peruvian Chicken with Potatoes & Tomato (Herb-Lemon),snack,Peruvian,halal,300,25,32,6,potatoes; chicken; tomato; herb-lemon
+G1485,Peruvian Tofu with Quinoa & Tomato (Herb-Lemon),dinner,Peruvian,"halal, kosher, vegan, vegetarian",470,30,55,16,quinoa; tofu; tomato; herb-lemon
+G1486,Peruvian Tofu with Rice & Onion (Herb-Lemon),breakfast,Peruvian,"halal, kosher, vegan, vegetarian",279,15,38,7,rice; tofu; onion; herb-lemon
+G1487,Peruvian Chicken with Rice & Onion (Herb-Lemon),dinner,Peruvian,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1488,Peruvian Chicken with Rice & Onion (Herb-Lemon),breakfast,Peruvian,halal,303,25,34,6,rice; chicken; onion; herb-lemon
+G1489,Peruvian Chicken with Potatoes & Onion (Herb-Lemon),snack,Peruvian,halal,309,25,34,6,potatoes; chicken; onion; herb-lemon
+G1490,Peruvian Tofu with Potatoes & Onion (Herb-Lemon),lunch,Peruvian,"halal, kosher, vegan, vegetarian",475,27,64,12,potatoes; tofu; onion; herb-lemon
+G1491,Peruvian Tofu with Quinoa & Tomato (Herb-Lemon),dinner,Peruvian,"halal, kosher, vegan, vegetarian",470,30,55,16,quinoa; tofu; tomato; herb-lemon
+G1492,Peruvian Chicken with Quinoa & Tomato (Herb-Lemon),dinner,Peruvian,halal,510,46,49,14,quinoa; chicken; tomato; herb-lemon
+G1493,Peruvian Fish with Quinoa & Onion (Herb-Lemon),breakfast,Peruvian,"halal, kosher",309,25,31,8,quinoa; fish; onion; herb-lemon
+G1494,Peruvian Chicken with Rice & Onion (Herb-Lemon),lunch,Peruvian,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1495,Peruvian Chicken with Potatoes & Tomato (Herb-Lemon),lunch,Peruvian,halal,500,43,54,10,potatoes; chicken; tomato; herb-lemon
+G1496,Peruvian Tofu with Potatoes & Tomato (Herb-Lemon),breakfast,Peruvian,"halal, kosher, vegan, vegetarian",276,16,36,7,potatoes; tofu; tomato; herb-lemon
+G1497,Peruvian Chicken with Quinoa & Onion (Herb-Lemon),breakfast,Peruvian,halal,315,27,31,8,quinoa; chicken; onion; herb-lemon
+G1498,Peruvian Tofu with Potatoes & Tomato (Herb-Lemon),breakfast,Peruvian,"halal, kosher, vegan, vegetarian",276,16,36,7,potatoes; tofu; tomato; herb-lemon
+G1499,Peruvian Tofu with Rice & Tomato (Herb-Lemon),lunch,Peruvian,"halal, kosher, vegan, vegetarian",450,26,60,13,rice; tofu; tomato; herb-lemon
+G1500,Brazilian Beans with Beans & Cabbage (Herb-Lemon),brunch,Brazilian,"halal, kosher, vegan, vegetarian",232,13,40,4,beans; beans; cabbage; herb-lemon
+G1501,Brazilian Beans with Beans & Tomato (Herb-Lemon),breakfast,Brazilian,"halal, kosher, vegan, vegetarian",174,9,30,3,beans; beans; tomato; herb-lemon
+G1502,Brazilian Fish with Beans & Cabbage (Herb-Lemon),dinner,Brazilian,"halal, kosher",280,35,10,10,beans; fish; cabbage; herb-lemon
+G1503,Brazilian Beans with Rice & Cabbage (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",490,21,94,6,rice; beans; cabbage; herb-lemon
+G1504,Brazilian Fish with Beans & Onion (Herb-Lemon),lunch,Brazilian,"halal, kosher",295,34,14,10,beans; fish; onion; herb-lemon
+G1505,Brazilian Beans with Beans & Tomato (Herb-Lemon),dinner,Brazilian,"halal, kosher, vegan, vegetarian",290,16,50,5,beans; beans; tomato; herb-lemon
+G1506,Brazilian Chicken with Rice & Tomato (Herb-Lemon),dinner,Brazilian,halal,490,42,54,11,rice; chicken; tomato; herb-lemon
+G1507,Brazilian Chicken with Rice & Tomato (Herb-Lemon),lunch,Brazilian,halal,490,42,54,11,rice; chicken; tomato; herb-lemon
+G1508,Brazilian Fish with Beans & Tomato (Herb-Lemon),breakfast,Brazilian,"halal, kosher",168,20,6,6,beans; fish; tomato; herb-lemon
+G1509,Brazilian Fish with Rice & Tomato (Herb-Lemon),snack,Brazilian,"halal, kosher",288,22,32,6,rice; fish; tomato; herb-lemon
+G1510,Brazilian Fish with Beans & Cabbage (Herb-Lemon),dinner,Brazilian,"halal, kosher",280,35,10,10,beans; fish; cabbage; herb-lemon
+G1511,Brazilian Chicken with Rice & Onion (Herb-Lemon),lunch,Brazilian,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1512,Brazilian Chicken with Beans & Tomato (Herb-Lemon),snack,Brazilian,halal,174,22,6,6,beans; chicken; tomato; herb-lemon
+G1513,Brazilian Beans with Rice & Onion (Herb-Lemon),dinner,Brazilian,"halal, kosher, vegan, vegetarian",505,20,98,6,rice; beans; onion; herb-lemon
+G1514,Brazilian Chicken with Beans & Tomato (Herb-Lemon),breakfast,Brazilian,halal,174,22,6,6,beans; chicken; tomato; herb-lemon
+G1515,Brazilian Beef with Beans & Tomato (Herb-Lemon),dinner,Brazilian,,350,32,10,20,beans; beef; tomato; herb-lemon
+G1516,Brazilian Beans with Rice & Onion (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",505,20,98,6,rice; beans; onion; herb-lemon
+G1517,Brazilian Beef with Beans & Cabbage (Herb-Lemon),dinner,Brazilian,,350,33,10,20,beans; beef; cabbage; herb-lemon
+G1518,Brazilian Chicken with Beans & Onion (Herb-Lemon),dinner,Brazilian,halal,305,38,14,10,beans; chicken; onion; herb-lemon
+G1519,Brazilian Beans with Rice & Tomato (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",490,20,94,6,rice; beans; tomato; herb-lemon
+G1520,Brazilian Fish with Rice & Cabbage (Herb-Lemon),breakfast,Brazilian,"halal, kosher",288,23,32,6,rice; fish; cabbage; herb-lemon
+G1521,Brazilian Beans with Beans & Onion (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",305,16,54,5,beans; beans; onion; herb-lemon
+G1522,Brazilian Beans with Rice & Cabbage (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",490,21,94,6,rice; beans; cabbage; herb-lemon
+G1523,Brazilian Beef with Rice & Onion (Herb-Lemon),lunch,Brazilian,,565,36,58,21,rice; beef; onion; herb-lemon
+G1524,Brazilian Beans with Beans & Cabbage (Herb-Lemon),lunch,Brazilian,"halal, kosher, vegan, vegetarian",290,17,50,5,beans; beans; cabbage; herb-lemon
+G1525,Argentinian Chicken with Potatoes & Onion (Herb-Lemon),lunch,Argentinian,halal,515,43,58,10,potatoes; chicken; onion; herb-lemon
+G1526,Argentinian Fish with Potatoes & Tomato (Herb-Lemon),breakfast,Argentinian,"halal, kosher",294,23,32,6,potatoes; fish; tomato; herb-lemon
+G1527,Argentinian Fish with Potatoes & Tomato (Herb-Lemon),dinner,Argentinian,"halal, kosher",490,39,54,10,potatoes; fish; tomato; herb-lemon
+G1528,Argentinian Chicken with Potatoes & Onion (Herb-Lemon),lunch,Argentinian,halal,515,43,58,10,potatoes; chicken; onion; herb-lemon
+G1529,Argentinian Fish with Bread & Tomato (Herb-Lemon),brunch,Argentinian,"halal, kosher",352,32,30,9,bread; fish; tomato; herb-lemon
+G1530,Argentinian Chicken with Bread & Tomato (Herb-Lemon),lunch,Argentinian,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1531,Argentinian Chicken with Bread & Tomato (Herb-Lemon),lunch,Argentinian,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1532,Argentinian Fish with Potatoes & Tomato (Herb-Lemon),brunch,Argentinian,"halal, kosher",392,31,43,8,potatoes; fish; tomato; herb-lemon
+G1533,Argentinian Chicken with Potatoes & Tomato (Herb-Lemon),lunch,Argentinian,halal,500,43,54,10,potatoes; chicken; tomato; herb-lemon
+G1534,Argentinian Fish with Bread & Onion (Herb-Lemon),dinner,Argentinian,"halal, kosher",455,40,42,12,bread; fish; onion; herb-lemon
+G1535,Argentinian Chicken with Potatoes & Onion (Herb-Lemon),lunch,Argentinian,halal,515,43,58,10,potatoes; chicken; onion; herb-lemon
+G1536,Argentinian Fish with Bread & Tomato (Herb-Lemon),lunch,Argentinian,"halal, kosher",440,40,38,12,bread; fish; tomato; herb-lemon
+G1537,Argentinian Chicken with Potatoes & Tomato (Herb-Lemon),lunch,Argentinian,halal,500,43,54,10,potatoes; chicken; tomato; herb-lemon
+G1538,Argentinian Fish with Potatoes & Onion (Herb-Lemon),lunch,Argentinian,"halal, kosher",505,39,58,10,potatoes; fish; onion; herb-lemon
+G1539,Argentinian Chicken with Bread & Tomato (Herb-Lemon),lunch,Argentinian,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1540,Argentinian Fish with Potatoes & Tomato (Herb-Lemon),lunch,Argentinian,"halal, kosher",490,39,54,10,potatoes; fish; tomato; herb-lemon
+G1541,Argentinian Chicken with Potatoes & Onion (Herb-Lemon),brunch,Argentinian,halal,412,34,46,8,potatoes; chicken; onion; herb-lemon
+G1542,Argentinian Chicken with Potatoes & Tomato (Herb-Lemon),dinner,Argentinian,halal,500,43,54,10,potatoes; chicken; tomato; herb-lemon
+G1543,Argentinian Chicken with Bread & Onion (Herb-Lemon),dinner,Argentinian,halal,465,44,42,12,bread; chicken; onion; herb-lemon
+G1544,Argentinian Chicken with Bread & Tomato (Herb-Lemon),dinner,Argentinian,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1545,Argentinian Chicken with Potatoes & Tomato (Herb-Lemon),lunch,Argentinian,halal,500,43,54,10,potatoes; chicken; tomato; herb-lemon
+G1546,Argentinian Beef with Bread & Onion (Herb-Lemon),brunch,Argentinian,,420,30,33,17,bread; beef; onion; herb-lemon
+G1547,Argentinian Fish with Potatoes & Tomato (Herb-Lemon),lunch,Argentinian,"halal, kosher",490,39,54,10,potatoes; fish; tomato; herb-lemon
+G1548,Argentinian Fish with Bread & Tomato (Herb-Lemon),dinner,Argentinian,"halal, kosher",440,40,38,12,bread; fish; tomato; herb-lemon
+G1549,Argentinian Beef with Bread & Tomato (Herb-Lemon),lunch,Argentinian,,510,38,38,22,bread; beef; tomato; herb-lemon
+G1550,American Eggs with Bread & Spinach (Yogurt Sauce),dinner,American,"halal, kosher, vegetarian",420,29,41,15,bread; eggs; spinach; yogurt sauce
+G1551,American Eggs with Bread & Broccoli (Herb-Lemon),dinner,American,"halal, kosher, vegetarian",415,25,44,15,bread; eggs; broccoli; herb-lemon
+G1552,American Fish with Oats & Spinach (Pesto),brunch,American,"halal, kosher",464,36,32,20,oats; fish; spinach; pesto
+G1553,American Beef with Potatoes & Broccoli (Tomato Sauce),breakfast,American,,363,24,40,12,potatoes; beef; broccoli; tomato sauce
+G1554,American Turkey with Oats & Peppers (Herb-Lemon),lunch,American,,480,43,45,13,oats; turkey; peppers; herb-lemon
+G1555,American Turkey with Rice & Peppers (Yogurt Sauce),lunch,American,,520,44,60,12,rice; turkey; peppers; yogurt sauce
+G1556,American Fish with Oats & Broccoli (Herb-Lemon),snack,American,"halal, kosher",297,26,27,8,oats; fish; broccoli; herb-lemon
+G1557,American Chicken with Pasta & Spinach (Herb-Lemon),snack,American,halal,312,29,31,7,pasta; chicken; spinach; herb-lemon
+G1558,American Beef with Potatoes & Broccoli (Yogurt Sauce),dinner,American,,615,44,61,22,potatoes; beef; broccoli; yogurt sauce
+G1559,American Eggs with Pasta & Broccoli (Yogurt Sauce),dinner,American,"halal, kosher, vegetarian",515,31,64,16,pasta; eggs; broccoli; yogurt sauce
+G1560,American Eggs with Pasta & Broccoli (Tomato Sauce),lunch,American,"halal, kosher, vegetarian",505,28,70,14,pasta; eggs; broccoli; tomato sauce
+G1561,American Fish with Rice & Spinach (Pesto),lunch,American,"halal, kosher",590,43,53,23,rice; fish; spinach; pesto
+G1562,American Tofu with Rice & Broccoli (Tomato Sauce),snack,American,"halal, kosher, vegan, vegetarian",297,18,43,7,rice; tofu; broccoli; tomato sauce
+G1563,American Fish with Pasta & Peppers (Yogurt Sauce),dinner,American,"halal, kosher",550,47,61,13,pasta; fish; peppers; yogurt sauce
+G1564,American Eggs with Oats & Broccoli (Pesto),dinner,American,"halal, kosher, vegetarian",555,28,49,28,oats; eggs; broccoli; pesto
+G1565,American Turkey with Pasta & Spinach (Yogurt Sauce),dinner,American,,540,50,56,13,pasta; turkey; spinach; yogurt sauce
+G1566,American Beef with Oats & Peppers (Pesto),lunch,American,,660,42,46,35,oats; beef; peppers; pesto
+G1567,American Chicken with Bread & Broccoli (Pesto),dinner,American,halal,585,49,43,25,bread; chicken; broccoli; pesto
+G1568,American Eggs with Potatoes & Spinach (Tomato Sauce),breakfast,American,"halal, kosher, vegetarian",276,15,37,6,potatoes; eggs; spinach; tomato sauce
+G1569,American Beef with Pasta & Peppers (Herb-Lemon),snack,American,,354,24,34,13,pasta; beef; peppers; herb-lemon
+G1570,American Beef with Rice & Spinach (Tomato Sauce),dinner,American,,570,40,61,20,rice; beef; spinach; tomato sauce
+G1571,American Chicken with Rice & Spinach (Herb-Lemon),dinner,American,halal,490,45,52,11,rice; chicken; spinach; herb-lemon
+G1572,American Fish with Rice & Peppers (Herb-Lemon),breakfast,American,"halal, kosher",294,23,34,6,rice; fish; peppers; herb-lemon
+G1573,American Fish with Bread & Broccoli (Tomato Sauce),lunch,American,"halal, kosher",485,44,51,12,bread; fish; broccoli; tomato sauce
+G1574,American Beef with Bread & Peppers (Herb-Lemon),brunch,American,,416,31,32,17,bread; beef; peppers; herb-lemon
+G1575,Canadian Fish with Potatoes & Broccoli (Yogurt Sauce),lunch,Canadian,"halal, kosher",545,46,61,12,potatoes; fish; broccoli; yogurt sauce
+G1576,Canadian Chicken with Potatoes & Spinach (Herb-Lemon),dinner,Canadian,halal,500,46,52,10,potatoes; chicken; spinach; herb-lemon
+G1577,Canadian Fish with Wild Rice & Broccoli (Yogurt Sauce),brunch,Canadian,"halal, kosher",412,38,44,10,wild rice; fish; broccoli; yogurt sauce
+G1578,Canadian Chicken with Potatoes & Spinach (Herb-Lemon),lunch,Canadian,halal,500,46,52,10,potatoes; chicken; spinach; herb-lemon
+G1579,Canadian Chicken with Bread & Broccoli (Herb-Lemon),lunch,Canadian,halal,475,47,42,13,bread; chicken; broccoli; herb-lemon
+G1580,Canadian Beans with Wild Rice & Spinach (Herb-Lemon),lunch,Canadian,"halal, kosher, vegan, vegetarian",470,26,86,6,wild rice; beans; spinach; herb-lemon
+G1581,Canadian Beans with Wild Rice & Spinach (Herb-Lemon),lunch,Canadian,"halal, kosher, vegan, vegetarian",470,26,86,6,wild rice; beans; spinach; herb-lemon
+G1582,Canadian Chicken with Wild Rice & Broccoli (Yogurt Sauce),breakfast,Canadian,halal,315,31,33,7,wild rice; chicken; broccoli; yogurt sauce
+G1583,Canadian Tofu with Potatoes & Broccoli (Herb-Lemon),lunch,Canadian,"halal, kosher, vegan, vegetarian",485,30,64,13,potatoes; tofu; broccoli; herb-lemon
+G1584,Canadian Chicken with Wild Rice & Spinach (Herb-Lemon),brunch,Canadian,halal,376,38,36,8,wild rice; chicken; spinach; herb-lemon
+G1585,Canadian Tofu with Bread & Broccoli (Herb-Lemon),dinner,Canadian,"halal, kosher, vegan, vegetarian",435,31,48,15,bread; tofu; broccoli; herb-lemon
+G1586,Canadian Fish with Potatoes & Broccoli (Yogurt Sauce),dinner,Canadian,"halal, kosher",545,46,61,12,potatoes; fish; broccoli; yogurt sauce
+G1587,Canadian Beans with Wild Rice & Broccoli (Herb-Lemon),lunch,Canadian,"halal, kosher, vegan, vegetarian",495,26,92,7,wild rice; beans; broccoli; herb-lemon
+G1588,Canadian Chicken with Potatoes & Spinach (Yogurt Sauce),snack,Canadian,halal,318,30,33,6,potatoes; chicken; spinach; yogurt sauce
+G1589,Canadian Chicken with Bread & Spinach (Herb-Lemon),lunch,Canadian,halal,450,47,36,12,bread; chicken; spinach; herb-lemon
+G1590,Canadian Fish with Wild Rice & Spinach (Herb-Lemon),breakfast,Canadian,"halal, kosher",276,26,27,6,wild rice; fish; spinach; herb-lemon
+G1591,Canadian Beans with Wild Rice & Spinach (Yogurt Sauce),breakfast,Canadian,"halal, kosher, vegan, vegetarian",300,18,53,4,wild rice; beans; spinach; yogurt sauce
+G1592,Canadian Fish with Potatoes & Broccoli (Yogurt Sauce),lunch,Canadian,"halal, kosher",545,46,61,12,potatoes; fish; broccoli; yogurt sauce
+G1593,Canadian Chicken with Wild Rice & Broccoli (Yogurt Sauce),breakfast,Canadian,halal,315,31,33,7,wild rice; chicken; broccoli; yogurt sauce
+G1594,Canadian Fish with Bread & Spinach (Yogurt Sauce),lunch,Canadian,"halal, kosher",470,47,39,13,bread; fish; spinach; yogurt sauce
+G1595,Canadian Fish with Wild Rice & Broccoli (Herb-Lemon),dinner,Canadian,"halal, kosher",485,44,52,12,wild rice; fish; broccoli; herb-lemon
+G1596,Canadian Beans with Wild Rice & Broccoli (Yogurt Sauce),snack,Canadian,"halal, kosher, vegan, vegetarian",315,18,57,4,wild rice; beans; broccoli; yogurt sauce
+G1597,Canadian Chicken with Bread & Broccoli (Herb-Lemon),dinner,Canadian,halal,475,47,42,13,bread; chicken; broccoli; herb-lemon
+G1598,Canadian Fish with Bread & Broccoli (Yogurt Sauce),dinner,Canadian,"halal, kosher",495,47,45,14,bread; fish; broccoli; yogurt sauce
+G1599,Canadian Tofu with Bread & Broccoli (Yogurt Sauce),snack,Canadian,"halal, kosher, vegan, vegetarian",279,21,30,9,bread; tofu; broccoli; yogurt sauce
+G1600,Caribbean Fish with Plantain & Cabbage (Herb-Lemon),breakfast,Caribbean,"halal, kosher",300,22,40,6,plantain; fish; cabbage; herb-lemon
+G1601,Caribbean Fish with Plantain & Peppers (Chili-Garlic),dinner,Caribbean,"halal, kosher",520,37,78,8,plantain; fish; peppers; chili-garlic
+G1602,Caribbean Beans with Bread & Cabbage (Herb-Lemon),lunch,Caribbean,"halal, kosher, vegan, vegetarian",450,23,78,7,bread; beans; cabbage; herb-lemon
+G1603,Caribbean Beans with Rice & Cabbage (Herb-Lemon),dinner,Caribbean,"halal, kosher, vegan, vegetarian",490,21,94,6,rice; beans; cabbage; herb-lemon
+G1604,Caribbean Fish with Bread & Cabbage (Chili-Garlic),dinner,Caribbean,"halal, kosher",450,41,45,10,bread; fish; cabbage; chili-garlic
+G1605,Caribbean Chicken with Rice & Cabbage (Herb-Lemon),breakfast,Caribbean,halal,294,25,32,6,rice; chicken; cabbage; herb-lemon
+G1606,Caribbean Chicken with Rice & Cabbage (Herb-Lemon),lunch,Caribbean,halal,490,43,54,11,rice; chicken; cabbage; herb-lemon
+G1607,Caribbean Pork with Rice & Onion (Herb-Lemon),brunch,Caribbean,,460,27,46,18,rice; pork; onion; herb-lemon
+G1608,Caribbean Beans with Rice & Cabbage (Chili-Garlic),brunch,Caribbean,"halal, kosher, vegan, vegetarian",400,16,80,3,rice; beans; cabbage; chili-garlic
+G1609,Caribbean Fish with Bread & Peppers (Chili-Garlic),breakfast,Caribbean,"halal, kosher",276,24,28,6,bread; fish; peppers; chili-garlic
+G1610,Caribbean Beans with Plantain & Peppers (Chili-Garlic),dinner,Caribbean,"halal, kosher, vegan, vegetarian",530,19,118,3,plantain; beans; peppers; chili-garlic
+G1611,Caribbean Beans with Rice & Cabbage (Herb-Lemon),lunch,Caribbean,"halal, kosher, vegan, vegetarian",490,21,94,6,rice; beans; cabbage; herb-lemon
+G1612,Caribbean Chicken with Plantain & Peppers (Herb-Lemon),lunch,Caribbean,halal,520,41,71,10,plantain; chicken; peppers; herb-lemon
+G1613,Caribbean Chicken with Plantain & Onion (Chili-Garlic),lunch,Caribbean,halal,535,40,79,8,plantain; chicken; onion; chili-garlic
+G1614,Caribbean Fish with Plantain & Cabbage (Herb-Lemon),breakfast,Caribbean,"halal, kosher",300,22,40,6,plantain; fish; cabbage; herb-lemon
+G1615,Caribbean Fish with Bread & Peppers (Chili-Garlic),lunch,Caribbean,"halal, kosher",460,41,48,10,bread; fish; peppers; chili-garlic
+G1616,Caribbean Beans with Plantain & Cabbage (Chili-Garlic),dinner,Caribbean,"halal, kosher, vegan, vegetarian",520,19,115,3,plantain; beans; cabbage; chili-garlic
+G1617,Caribbean Pork with Rice & Peppers (Chili-Garlic),lunch,Caribbean,,580,35,64,21,rice; pork; peppers; chili-garlic
+G1618,Caribbean Beans with Rice & Cabbage (Chili-Garlic),snack,Caribbean,"halal, kosher, vegan, vegetarian",300,12,60,2,rice; beans; cabbage; chili-garlic
+G1619,Caribbean Pork with Bread & Onion (Herb-Lemon),snack,Caribbean,,321,21,25,14,bread; pork; onion; herb-lemon
+G1620,Caribbean Fish with Bread & Onion (Chili-Garlic),lunch,Caribbean,"halal, kosher",465,40,49,10,bread; fish; onion; chili-garlic
+G1621,Caribbean Pork with Bread & Cabbage (Chili-Garlic),lunch,Caribbean,,530,37,45,22,bread; pork; cabbage; chili-garlic
+G1622,Caribbean Chicken with Rice & Peppers (Herb-Lemon),lunch,Caribbean,halal,500,43,57,11,rice; chicken; peppers; herb-lemon
+G1623,Caribbean Beans with Plantain & Peppers (Herb-Lemon),dinner,Caribbean,"halal, kosher, vegan, vegetarian",520,19,111,5,plantain; beans; peppers; herb-lemon
+G1624,Caribbean Chicken with Rice & Cabbage (Chili-Garlic),brunch,Caribbean,halal,400,34,48,7,rice; chicken; cabbage; chili-garlic
+G1625,British Eggs with Potatoes & Onion (Yogurt Sauce),breakfast,British,"halal, kosher, vegetarian",291,15,37,7,potatoes; eggs; onion; yogurt sauce
+G1626,British Fish with Barley & Green Beans (Yogurt Sauce),lunch,British,"halal, kosher",515,43,58,12,barley; fish; green beans; yogurt sauce
+G1627,British Beef with Bread & Green Beans (Herb-Lemon),lunch,British,,515,39,39,22,bread; beef; green beans; herb-lemon
+G1628,British Beef with Bread & Green Beans (Yogurt Sauce),dinner,British,,545,43,42,23,bread; beef; green beans; yogurt sauce
+G1629,British Chicken with Barley & Onion (Yogurt Sauce),breakfast,British,halal,321,27,36,7,barley; chicken; onion; yogurt sauce
+G1630,British Fish with Barley & Onion (Herb-Lemon),lunch,British,"halal, kosher",495,38,58,11,barley; fish; onion; herb-lemon
+G1631,British Eggs with Bread & Green Beans (Herb-Lemon),breakfast,British,"halal, kosher, vegetarian",237,13,24,8,bread; eggs; green beans; herb-lemon
+G1632,British Beef with Potatoes & Green Beans (Herb-Lemon),lunch,British,,565,38,55,20,potatoes; beef; green beans; herb-lemon
+G1633,British Chicken with Potatoes & Green Beans (Yogurt Sauce),dinner,British,halal,535,48,58,11,potatoes; chicken; green beans; yogurt sauce
+G1634,British Beef with Barley & Onion (Herb-Lemon),lunch,British,,565,36,58,21,barley; beef; onion; herb-lemon
+G1635,British Chicken with Potatoes & Onion (Herb-Lemon),breakfast,British,halal,309,25,34,6,potatoes; chicken; onion; herb-lemon
+G1636,British Beef with Bread & Green Beans (Yogurt Sauce),breakfast,British,,327,25,25,13,bread; beef; green beans; yogurt sauce
+G1637,British Eggs with Barley & Onion (Yogurt Sauce),breakfast,British,"halal, kosher, vegetarian",285,14,37,8,barley; eggs; onion; yogurt sauce
+G1638,British Eggs with Barley & Green Beans (Yogurt Sauce),breakfast,British,"halal, kosher, vegetarian",279,15,36,8,barley; eggs; green beans; yogurt sauce
+G1639,British Fish with Potatoes & Onion (Yogurt Sauce),brunch,British,"halal, kosher",428,34,48,8,potatoes; fish; onion; yogurt sauce
+G1640,British Chicken with Potatoes & Onion (Yogurt Sauce),dinner,British,halal,545,47,61,11,potatoes; chicken; onion; yogurt sauce
+G1641,British Eggs with Barley & Green Beans (Herb-Lemon),lunch,British,"halal, kosher, vegetarian",435,21,57,13,barley; eggs; green beans; herb-lemon
+G1642,British Eggs with Potatoes & Green Beans (Herb-Lemon),brunch,British,"halal, kosher, vegetarian",356,17,45,9,potatoes; eggs; green beans; herb-lemon
+G1643,British Beef with Barley & Onion (Yogurt Sauce),lunch,British,,595,40,61,22,barley; beef; onion; yogurt sauce
+G1644,British Fish with Bread & Onion (Yogurt Sauce),lunch,British,"halal, kosher",485,44,45,13,bread; fish; onion; yogurt sauce
+G1645,British Fish with Potatoes & Green Beans (Herb-Lemon),brunch,British,"halal, kosher",396,32,44,8,potatoes; fish; green beans; herb-lemon
+G1646,British Beef with Bread & Onion (Yogurt Sauce),dinner,British,,555,42,45,23,bread; beef; onion; yogurt sauce
+G1647,British Chicken with Potatoes & Green Beans (Herb-Lemon),dinner,British,halal,505,44,55,10,potatoes; chicken; green beans; herb-lemon
+G1648,British Beef with Bread & Green Beans (Yogurt Sauce),dinner,British,,545,43,42,23,bread; beef; green beans; yogurt sauce
+G1649,British Chicken with Potatoes & Green Beans (Yogurt Sauce),lunch,British,halal,535,48,58,11,potatoes; chicken; green beans; yogurt sauce
+G1650,Spanish Eggs with Barley & Peppers (Herb-Lemon),dinner,Spanish,"halal, kosher, vegetarian",440,21,59,13,barley; eggs; peppers; herb-lemon
+G1651,Spanish Chicken with Bread & Peppers (Herb-Lemon),dinner,Spanish,halal,460,45,41,12,bread; chicken; peppers; herb-lemon
+G1652,Spanish Eggs with Bread & Tomato (Herb-Lemon),dinner,Spanish,"halal, kosher, vegetarian",390,22,40,14,bread; eggs; tomato; herb-lemon
+G1653,Spanish Chicken with Rice & Peppers (Herb-Lemon),breakfast,Spanish,halal,300,25,34,6,rice; chicken; peppers; herb-lemon
+G1654,Spanish Fish with Bread & Onion (Herb-Lemon),breakfast,Spanish,"halal, kosher",273,24,25,7,bread; fish; onion; herb-lemon
+G1655,Spanish Chicken with Bread & Onion (Herb-Lemon),dinner,Spanish,halal,465,44,42,12,bread; chicken; onion; herb-lemon
+G1656,Spanish Chicken with Barley & Tomato (Herb-Lemon),breakfast,Spanish,halal,294,25,32,6,barley; chicken; tomato; herb-lemon
+G1657,Spanish Beans with Bread & Peppers (Herb-Lemon),snack,Spanish,"halal, kosher, vegan, vegetarian",276,13,48,4,bread; beans; peppers; herb-lemon
+G1658,Spanish Chicken with Bread & Tomato (Herb-Lemon),lunch,Spanish,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1659,Spanish Eggs with Bread & Tomato (Herb-Lemon),dinner,Spanish,"halal, kosher, vegetarian",390,22,40,14,bread; eggs; tomato; herb-lemon
+G1660,Spanish Chicken with Barley & Onion (Herb-Lemon),brunch,Spanish,halal,404,33,46,8,barley; chicken; onion; herb-lemon
+G1661,Spanish Chicken with Bread & Tomato (Herb-Lemon),dinner,Spanish,halal,450,44,38,12,bread; chicken; tomato; herb-lemon
+G1662,Spanish Beans with Barley & Peppers (Herb-Lemon),snack,Spanish,"halal, kosher, vegan, vegetarian",300,12,58,3,barley; beans; peppers; herb-lemon
+G1663,Spanish Chicken with Bread & Peppers (Herb-Lemon),breakfast,Spanish,halal,276,27,24,7,bread; chicken; peppers; herb-lemon
+G1664,Spanish Eggs with Rice & Peppers (Herb-Lemon),snack,Spanish,"halal, kosher, vegetarian",264,12,35,7,rice; eggs; peppers; herb-lemon
+G1665,Spanish Chicken with Bread & Peppers (Herb-Lemon),brunch,Spanish,halal,368,36,32,9,bread; chicken; peppers; herb-lemon
+G1666,Spanish Eggs with Barley & Onion (Herb-Lemon),dinner,Spanish,"halal, kosher, vegetarian",445,20,60,13,barley; eggs; onion; herb-lemon
+G1667,Spanish Fish with Rice & Onion (Herb-Lemon),brunch,Spanish,"halal, kosher",396,30,46,8,rice; fish; onion; herb-lemon
+G1668,Spanish Fish with Barley & Tomato (Herb-Lemon),dinner,Spanish,"halal, kosher",480,38,54,11,barley; fish; tomato; herb-lemon
+G1669,Spanish Chicken with Bread & Onion (Herb-Lemon),lunch,Spanish,halal,465,44,42,12,bread; chicken; onion; herb-lemon
+G1670,Spanish Beans with Bread & Tomato (Herb-Lemon),dinner,Spanish,"halal, kosher, vegan, vegetarian",450,22,78,7,bread; beans; tomato; herb-lemon
+G1671,Spanish Chicken with Barley & Tomato (Herb-Lemon),dinner,Spanish,halal,490,42,54,11,barley; chicken; tomato; herb-lemon
+G1672,Spanish Eggs with Rice & Tomato (Herb-Lemon),breakfast,Spanish,"halal, kosher, vegetarian",258,12,33,7,rice; eggs; tomato; herb-lemon
+G1673,Spanish Fish with Rice & Onion (Herb-Lemon),brunch,Spanish,"halal, kosher",396,30,46,8,rice; fish; onion; herb-lemon
+G1674,Spanish Fish with Rice & Peppers (Herb-Lemon),dinner,Spanish,"halal, kosher",490,39,57,11,rice; fish; peppers; herb-lemon
+G1675,Italian Chicken with Rice & Zucchini (Pesto),lunch,Italian,halal,600,45,54,23,rice; chicken; zucchini; pesto
+G1676,Italian Fish with Rice & Tomato (Pesto),lunch,Italian,"halal, kosher",590,40,55,23,rice; fish; tomato; pesto
+G1677,Italian Tofu with Bread & Spinach (Tomato Sauce),lunch,Italian,"halal, kosher, vegan, vegetarian",430,32,51,13,bread; tofu; spinach; tomato sauce
+G1678,Italian Fish with Barley & Tomato (Pesto),dinner,Italian,"halal, kosher",590,40,55,23,barley; fish; tomato; pesto
+G1679,Italian Fish with Rice & Tomato (Tomato Sauce),lunch,Italian,"halal, kosher",500,39,63,10,rice; fish; tomato; tomato sauce
+G1680,Italian Beans with Pasta & Spinach (Tomato Sauce),breakfast,Italian,"halal, kosher, vegan, vegetarian",324,16,61,3,pasta; beans; spinach; tomato sauce
+G1681,Italian Fish with Pasta & Tomato (Tomato Sauce),breakfast,Italian,"halal, kosher",318,25,38,6,pasta; fish; tomato; tomato sauce
+G1682,Italian Chicken with Rice & Zucchini (Tomato Sauce),snack,Italian,halal,306,26,37,6,rice; chicken; zucchini; tomato sauce
+G1683,Italian Chicken with Barley & Spinach (Tomato Sauce),lunch,Italian,halal,510,46,61,10,barley; chicken; spinach; tomato sauce
+G1684,Italian Beans with Rice & Tomato (Tomato Sauce),breakfast,Italian,"halal, kosher, vegan, vegetarian",306,12,61,3,rice; beans; tomato; tomato sauce
+G1685,Italian Tofu with Rice & Zucchini (Pesto),breakfast,Italian,"halal, kosher, vegan, vegetarian",336,17,36,15,rice; tofu; zucchini; pesto
+G1686,Italian Fish with Pasta & Spinach (Pesto),dinner,Italian,"halal, kosher",620,47,54,24,pasta; fish; spinach; pesto
+G1687,Italian Tofu with Barley & Spinach (Pesto),breakfast,Italian,"halal, kosher, vegan, vegetarian",336,18,35,15,barley; tofu; spinach; pesto
+G1688,Italian Tofu with Rice & Spinach (Tomato Sauce),lunch,Italian,"halal, kosher, vegan, vegetarian",470,30,67,12,rice; tofu; spinach; tomato sauce
+G1689,Italian Tofu with Bread & Zucchini (Pesto),lunch,Italian,"halal, kosher, vegan, vegetarian",520,31,44,26,bread; tofu; zucchini; pesto
+G1690,Italian Fish with Pasta & Tomato (Tomato Sauce),lunch,Italian,"halal, kosher",530,43,64,11,pasta; fish; tomato; tomato sauce
+G1691,Italian Fish with Bread & Tomato (Pesto),breakfast,Italian,"halal, kosher",330,25,23,14,bread; fish; tomato; pesto
+G1692,Italian Tofu with Pasta & Tomato (Pesto),breakfast,Italian,"halal, kosher, vegan, vegetarian",354,19,37,15,pasta; tofu; tomato; pesto
+G1693,Italian Beans with Barley & Spinach (Pesto),dinner,Italian,"halal, kosher, vegan, vegetarian",600,25,93,18,barley; beans; spinach; pesto
+G1694,Italian Beans with Rice & Zucchini (Tomato Sauce),breakfast,Italian,"halal, kosher, vegan, vegetarian",306,13,61,3,rice; beans; zucchini; tomato sauce
+G1695,Italian Tofu with Pasta & Tomato (Tomato Sauce),snack,Italian,"halal, kosher, vegan, vegetarian",300,18,42,7,pasta; tofu; tomato; tomato sauce
+G1696,Italian Chicken with Pasta & Spinach (Pesto),breakfast,Italian,halal,378,30,32,14,pasta; chicken; spinach; pesto
+G1697,Italian Tofu with Barley & Zucchini (Tomato Sauce),dinner,Italian,"halal, kosher, vegan, vegetarian",470,28,68,12,barley; tofu; zucchini; tomato sauce
+G1698,Italian Chicken with Rice & Tomato (Tomato Sauce),dinner,Italian,halal,510,43,63,10,rice; chicken; tomato; tomato sauce
+G1699,Italian Chicken with Rice & Zucchini (Tomato Sauce),lunch,Italian,halal,510,44,62,10,rice; chicken; zucchini; tomato sauce
+G1700,Greek Lentils with Barley & Spinach (Yogurt Sauce),dinner,Greek,"halal, kosher, vegan, vegetarian",530,31,95,6,barley; lentils; spinach; yogurt sauce
+G1701,Greek Beans with Bread & Spinach (Yogurt Sauce),breakfast,Greek,"halal, kosher, vegan, vegetarian",288,17,47,4,bread; beans; spinach; yogurt sauce
+G1702,Greek Fish with Rice & Tomato (Herb-Lemon),dinner,Greek,"halal, kosher",480,38,54,11,rice; fish; tomato; herb-lemon
+G1703,Greek Lentils with Rice & Spinach (Yogurt Sauce),lunch,Greek,"halal, kosher, vegan, vegetarian",530,31,95,6,rice; lentils; spinach; yogurt sauce
+G1704,Greek Fish with Rice & Tomato (Yogurt Sauce),dinner,Greek,"halal, kosher",510,42,57,12,rice; fish; tomato; yogurt sauce
+G1705,Greek Lentils with Bread & Onion (Yogurt Sauce),brunch,Greek,"halal, kosher, vegan, vegetarian",404,24,68,5,bread; lentils; onion; yogurt sauce
+G1706,Greek Chicken with Rice & Tomato (Yogurt Sauce),dinner,Greek,halal,520,46,57,12,rice; chicken; tomato; yogurt sauce
+G1707,Greek Chicken with Bread & Onion (Tahini),dinner,Greek,halal,585,49,43,24,bread; chicken; onion; tahini
+G1708,Greek Chicken with Barley & Tomato (Herb-Lemon),breakfast,Greek,halal,294,25,32,6,barley; chicken; tomato; herb-lemon
+G1709,Greek Beans with Barley & Onion (Herb-Lemon),breakfast,Greek,"halal, kosher, vegan, vegetarian",303,12,58,3,barley; beans; onion; herb-lemon
+G1710,Greek Lentils with Bread & Onion (Herb-Lemon),brunch,Greek,"halal, kosher, vegan, vegetarian",380,20,65,4,bread; lentils; onion; herb-lemon
+G1711,Greek Beans with Barley & Spinach (Tahini),dinner,Greek,"halal, kosher, vegan, vegetarian",610,28,93,18,barley; beans; spinach; tahini
+G1712,Greek Beans with Bread & Spinach (Herb-Lemon),lunch,Greek,"halal, kosher, vegan, vegetarian",450,25,76,7,bread; beans; spinach; herb-lemon
+G1713,Greek Fish with Bread & Spinach (Herb-Lemon),dinner,Greek,"halal, kosher",440,43,36,12,bread; fish; spinach; herb-lemon
+G1714,Greek Chicken with Barley & Tomato (Tahini),lunch,Greek,halal,610,47,55,23,barley; chicken; tomato; tahini
+G1715,Greek Beans with Barley & Onion (Yogurt Sauce),brunch,Greek,"halal, kosher, vegan, vegetarian",428,19,80,5,barley; beans; onion; yogurt sauce
+G1716,Greek Fish with Rice & Spinach (Herb-Lemon),lunch,Greek,"halal, kosher",480,41,52,11,rice; fish; spinach; herb-lemon
+G1717,Greek Fish with Rice & Tomato (Yogurt Sauce),lunch,Greek,"halal, kosher",510,42,57,12,rice; fish; tomato; yogurt sauce
+G1718,Greek Beans with Bread & Spinach (Yogurt Sauce),lunch,Greek,"halal, kosher, vegan, vegetarian",480,29,79,8,bread; beans; spinach; yogurt sauce
+G1719,Greek Beans with Bread & Tomato (Yogurt Sauce),dinner,Greek,"halal, kosher, vegan, vegetarian",480,26,81,8,bread; beans; tomato; yogurt sauce
+G1720,Greek Lentils with Rice & Onion (Herb-Lemon),lunch,Greek,"halal, kosher, vegan, vegetarian",515,24,98,5,rice; lentils; onion; herb-lemon
+G1721,Greek Beans with Rice & Onion (Tahini),breakfast,Greek,"halal, kosher, vegan, vegetarian",375,15,59,10,rice; beans; onion; tahini
+G1722,Greek Beans with Bread & Onion (Herb-Lemon),lunch,Greek,"halal, kosher, vegan, vegetarian",465,22,82,7,bread; beans; onion; herb-lemon
+G1723,Greek Beans with Bread & Onion (Yogurt Sauce),lunch,Greek,"halal, kosher, vegan, vegetarian",495,26,85,8,bread; beans; onion; yogurt sauce
+G1724,Greek Beans with Bread & Tomato (Herb-Lemon),dinner,Greek,"halal, kosher, vegan, vegetarian",450,22,78,7,bread; beans; tomato; herb-lemon
+G1725,Eastern European Beef with Buckwheat & Carrots (Herb-Lemon),lunch,Eastern European,,560,38,49,22,buckwheat; beef; carrots; herb-lemon
+G1726,Eastern European Chicken with Bread & Carrots (Tomato Sauce),dinner,Eastern European,halal,485,45,50,11,bread; chicken; carrots; tomato sauce
+G1727,Eastern European Fish with Potatoes & Onion (Herb-Lemon),dinner,Eastern European,"halal, kosher",505,39,58,10,potatoes; fish; onion; herb-lemon
+G1728,Eastern European Chicken with Buckwheat & Onion (Tomato Sauce),lunch,Eastern European,halal,520,45,59,11,buckwheat; chicken; onion; tomato sauce
+G1729,Eastern European Eggs with Bread & Carrots (Herb-Lemon),dinner,Eastern European,"halal, kosher, vegetarian",405,22,43,14,bread; eggs; carrots; herb-lemon
+G1730,Eastern European Chicken with Buckwheat & Onion (Tomato Sauce),lunch,Eastern European,halal,520,45,59,11,buckwheat; chicken; onion; tomato sauce
+G1731,Eastern European Fish with Bread & Carrots (Tomato Sauce),lunch,Eastern European,"halal, kosher",475,41,50,11,bread; fish; carrots; tomato sauce
+G1732,Eastern European Beef with Potatoes & Cabbage (Herb-Lemon),snack,Eastern European,,336,22,32,12,potatoes; beef; cabbage; herb-lemon
+G1733,Eastern European Eggs with Potatoes & Onion (Herb-Lemon),brunch,Eastern European,"halal, kosher, vegetarian",364,16,48,9,potatoes; eggs; onion; herb-lemon
+G1734,Eastern European Eggs with Potatoes & Cabbage (Herb-Lemon),brunch,Eastern European,"halal, kosher, vegetarian",352,17,44,9,potatoes; eggs; cabbage; herb-lemon
+G1735,Eastern European Beef with Bread & Onion (Tomato Sauce),breakfast,Eastern European,,327,23,30,12,bread; beef; onion; tomato sauce
+G1736,Eastern European Eggs with Bread & Carrots (Herb-Lemon),lunch,Eastern European,"halal, kosher, vegetarian",405,22,43,14,bread; eggs; carrots; herb-lemon
+G1737,Eastern European Chicken with Buckwheat & Cabbage (Herb-Lemon),lunch,Eastern European,halal,485,45,46,12,buckwheat; chicken; cabbage; herb-lemon
+G1738,Eastern European Eggs with Bread & Cabbage (Herb-Lemon),lunch,Eastern European,"halal, kosher, vegetarian",390,23,40,14,bread; eggs; cabbage; herb-lemon
+G1739,Eastern European Beef with Buckwheat & Onion (Herb-Lemon),dinner,Eastern European,,560,38,50,22,buckwheat; beef; onion; herb-lemon
+G1740,Eastern European Fish with Buckwheat & Carrots (Tomato Sauce),lunch,Eastern European,"halal, kosher",510,41,58,11,buckwheat; fish; carrots; tomato sauce
+G1741,Eastern European Chicken with Potatoes & Cabbage (Tomato Sauce),breakfast,Eastern European,halal,312,27,37,5,potatoes; chicken; cabbage; tomato sauce
+G1742,Eastern European Chicken with Buckwheat & Carrots (Herb-Lemon),lunch,Eastern European,halal,500,44,49,12,buckwheat; chicken; carrots; herb-lemon
+G1743,Eastern European Eggs with Potatoes & Onion (Herb-Lemon),lunch,Eastern European,"halal, kosher, vegetarian",455,21,60,12,potatoes; eggs; onion; herb-lemon
+G1744,Eastern European Chicken with Bread & Carrots (Herb-Lemon),breakfast,Eastern European,halal,279,26,24,7,bread; chicken; carrots; herb-lemon
+G1745,Eastern European Chicken with Potatoes & Cabbage (Tomato Sauce),snack,Eastern European,halal,312,27,37,5,potatoes; chicken; cabbage; tomato sauce
+G1746,Eastern European Chicken with Buckwheat & Carrots (Herb-Lemon),lunch,Eastern European,halal,500,44,49,12,buckwheat; chicken; carrots; herb-lemon
+G1747,Eastern European Eggs with Buckwheat & Carrots (Herb-Lemon),lunch,Eastern European,"halal, kosher, vegetarian",440,22,51,14,buckwheat; eggs; carrots; herb-lemon
+G1748,Eastern European Fish with Buckwheat & Onion (Herb-Lemon),breakfast,Eastern European,"halal, kosher",294,24,30,7,buckwheat; fish; onion; herb-lemon
+G1749,Eastern European Fish with Bread & Onion (Tomato Sauce),dinner,Eastern European,"halal, kosher",475,41,51,11,bread; fish; onion; tomato sauce
+G1750,Turkish Fish with Bread & Tomato (Yogurt Sauce),lunch,Turkish,"halal, kosher",470,44,41,13,bread; fish; tomato; yogurt sauce
+G1751,Turkish Chicken with Bread & Tomato (Yogurt Sauce),snack,Turkish,halal,288,28,24,7,bread; chicken; tomato; yogurt sauce
+G1752,Turkish Lamb with Barley & Peppers (Yogurt Sauce),dinner,Turkish,,610,39,60,26,barley; lamb; peppers; yogurt sauce
+G1753,Turkish Chicken with Barley & Onion (Yogurt Sauce),lunch,Turkish,halal,535,46,61,12,barley; chicken; onion; yogurt sauce
+G1754,Turkish Fish with Rice & Peppers (Yogurt Sauce),lunch,Turkish,"halal, kosher",520,43,60,12,rice; fish; peppers; yogurt sauce
+G1755,Turkish Chicken with Barley & Peppers (Yogurt Sauce),lunch,Turkish,halal,530,47,60,12,barley; chicken; peppers; yogurt sauce
+G1756,Turkish Chickpeas with Barley & Onion (Tahini),breakfast,Turkish,"halal, kosher, vegan, vegetarian",381,13,57,11,barley; chickpeas; onion; tahini
+G1757,Turkish Chickpeas with Bread & Peppers (Yogurt Sauce),breakfast,Turkish,"halal, kosher, vegan, vegetarian",300,15,48,5,bread; chickpeas; peppers; yogurt sauce
+G1758,Turkish Chicken with Rice & Onion (Tahini),brunch,Turkish,halal,500,37,47,18,rice; chicken; onion; tahini
+G1759,Turkish Fish with Rice & Peppers (Yogurt Sauce),dinner,Turkish,"halal, kosher",520,43,60,12,rice; fish; peppers; yogurt sauce
+G1760,Turkish Chicken with Barley & Onion (Yogurt Sauce),lunch,Turkish,halal,535,46,61,12,barley; chicken; onion; yogurt sauce
+G1761,Turkish Lamb with Bread & Peppers (Yogurt Sauce),dinner,Turkish,,570,41,44,27,bread; lamb; peppers; yogurt sauce
+G1762,Turkish Lamb with Rice & Onion (Tahini),dinner,Turkish,,705,39,59,37,rice; lamb; onion; tahini
+G1763,Turkish Chickpeas with Barley & Tomato (Tahini),brunch,Turkish,"halal, kosher, vegan, vegetarian",496,18,72,15,barley; chickpeas; tomato; tahini
+G1764,Turkish Chicken with Barley & Peppers (Yogurt Sauce),lunch,Turkish,halal,530,47,60,12,barley; chicken; peppers; yogurt sauce
+G1765,Turkish Chickpeas with Rice & Tomato (Yogurt Sauce),snack,Turkish,"halal, kosher, vegan, vegetarian",318,13,55,4,rice; chickpeas; tomato; yogurt sauce
+G1766,Turkish Chicken with Barley & Onion (Yogurt Sauce),dinner,Turkish,halal,535,46,61,12,barley; chicken; onion; yogurt sauce
+G1767,Turkish Fish with Bread & Onion (Yogurt Sauce),lunch,Turkish,"halal, kosher",485,44,45,13,bread; fish; onion; yogurt sauce
+G1768,Turkish Chicken with Barley & Onion (Tahini),breakfast,Turkish,halal,375,28,35,13,barley; chicken; onion; tahini
+G1769,Turkish Chickpeas with Bread & Peppers (Yogurt Sauce),dinner,Turkish,"halal, kosher, vegan, vegetarian",500,25,80,9,bread; chickpeas; peppers; yogurt sauce
+G1770,Turkish Chicken with Barley & Tomato (Yogurt Sauce),breakfast,Turkish,halal,312,27,34,7,barley; chicken; tomato; yogurt sauce
+G1771,Turkish Fish with Bread & Peppers (Yogurt Sauce),lunch,Turkish,"halal, kosher",480,45,44,13,bread; fish; peppers; yogurt sauce
+G1772,Turkish Lamb with Bread & Tomato (Tahini),lunch,Turkish,,650,41,39,38,bread; lamb; tomato; tahini
+G1773,Turkish Fish with Bread & Onion (Tahini),lunch,Turkish,"halal, kosher",575,45,43,24,bread; fish; onion; tahini
+G1774,Turkish Lamb with Rice & Tomato (Yogurt Sauce),dinner,Turkish,,600,38,57,26,rice; lamb; tomato; yogurt sauce
+G1775,Ethiopian Lentils with Injera & Cabbage (Peanut Sauce),dinner,Ethiopian,"halal, kosher, vegan, vegetarian",640,31,99,17,injera; lentils; cabbage; peanut sauce
+G1776,Ethiopian Fish with Injera & Onion (Peanut Sauce),snack,Ethiopian,"halal, kosher",381,26,37,13,injera; fish; onion; peanut sauce
+G1777,Ethiopian Tofu with Injera & Onion (Tomato Sauce),breakfast,Ethiopian,"halal, kosher, vegan, vegetarian",291,16,42,7,injera; tofu; onion; tomato sauce
+G1778,Ethiopian Eggs with Injera & Spinach (Tomato Sauce),dinner,Ethiopian,"halal, kosher, vegetarian",450,25,61,12,injera; eggs; spinach; tomato sauce
+G1779,Ethiopian Chicken with Injera & Cabbage (Peanut Sauce),dinner,Ethiopian,halal,630,49,59,23,injera; chicken; cabbage; peanut sauce
+G1780,Ethiopian Fish with Injera & Onion (Tomato Sauce),dinner,Ethiopian,"halal, kosher",515,40,65,10,injera; fish; onion; tomato sauce
+G1781,Ethiopian Fish with Injera & Onion (Tomato Sauce),snack,Ethiopian,"halal, kosher",309,24,39,6,injera; fish; onion; tomato sauce
+G1782,Ethiopian Eggs with Injera & Spinach (Peanut Sauce),lunch,Ethiopian,"halal, kosher, vegetarian",570,29,59,25,injera; eggs; spinach; peanut sauce
+G1783,Ethiopian Chicken with Injera & Onion (Tomato Sauce),breakfast,Ethiopian,halal,315,26,39,6,injera; chicken; onion; tomato sauce
+G1784,Ethiopian Eggs with Injera & Cabbage (Tomato Sauce),lunch,Ethiopian,"halal, kosher, vegetarian",450,23,63,12,injera; eggs; cabbage; tomato sauce
+G1785,Ethiopian Lentils with Injera & Spinach (Peanut Sauce),dinner,Ethiopian,"halal, kosher, vegan, vegetarian",640,33,97,17,injera; lentils; spinach; peanut sauce
+G1786,Ethiopian Fish with Injera & Onion (Peanut Sauce),breakfast,Ethiopian,"halal, kosher",381,26,37,13,injera; fish; onion; peanut sauce
+G1787,Ethiopian Chicken with Injera & Spinach (Peanut Sauce),lunch,Ethiopian,halal,630,51,57,23,injera; chicken; spinach; peanut sauce
+G1788,Ethiopian Chicken with Injera & Spinach (Peanut Sauce),dinner,Ethiopian,halal,630,51,57,23,injera; chicken; spinach; peanut sauce
+G1789,Ethiopian Chicken with Injera & Cabbage (Peanut Sauce),lunch,Ethiopian,halal,630,49,59,23,injera; chicken; cabbage; peanut sauce
+G1790,Ethiopian Chicken with Injera & Onion (Peanut Sauce),lunch,Ethiopian,halal,645,48,63,23,injera; chicken; onion; peanut sauce
+G1791,Ethiopian Eggs with Injera & Spinach (Peanut Sauce),dinner,Ethiopian,"halal, kosher, vegetarian",570,29,59,25,injera; eggs; spinach; peanut sauce
+G1792,Ethiopian Eggs with Injera & Spinach (Peanut Sauce),dinner,Ethiopian,"halal, kosher, vegetarian",570,29,59,25,injera; eggs; spinach; peanut sauce
+G1793,Ethiopian Eggs with Injera & Cabbage (Tomato Sauce),dinner,Ethiopian,"halal, kosher, vegetarian",450,23,63,12,injera; eggs; cabbage; tomato sauce
+G1794,Ethiopian Chicken with Injera & Spinach (Peanut Sauce),dinner,Ethiopian,halal,630,51,57,23,injera; chicken; spinach; peanut sauce
+G1795,Ethiopian Fish with Injera & Onion (Peanut Sauce),dinner,Ethiopian,"halal, kosher",635,44,63,23,injera; fish; onion; peanut sauce
+G1796,Ethiopian Lentils with Injera & Spinach (Tomato Sauce),dinner,Ethiopian,"halal, kosher, vegan, vegetarian",520,29,99,4,injera; lentils; spinach; tomato sauce
+G1797,Ethiopian Chicken with Injera & Spinach (Tomato Sauce),dinner,Ethiopian,halal,510,47,59,10,injera; chicken; spinach; tomato sauce
+G1798,Ethiopian Lentils with Injera & Spinach (Tomato Sauce),breakfast,Ethiopian,"halal, kosher, vegan, vegetarian",312,17,59,2,injera; lentils; spinach; tomato sauce
+G1799,Ethiopian Eggs with Injera & Cabbage (Tomato Sauce),dinner,Ethiopian,"halal, kosher, vegetarian",450,23,63,12,injera; eggs; cabbage; tomato sauce
+G1800,Moroccan Chickpeas with Barley & Zucchini (Herb-Lemon),dinner,Moroccan,"halal, kosher, vegan, vegetarian",500,19,89,7,barley; chickpeas; zucchini; herb-lemon
+G1801,Moroccan Chicken with Couscous & Zucchini (Curry),snack,Moroccan,halal,348,28,34,10,couscous; chicken; zucchini; curry
+G1802,Moroccan Lamb with Barley & Zucchini (Herb-Lemon),dinner,Moroccan,,570,35,53,25,barley; lamb; zucchini; herb-lemon
+G1803,Moroccan Chicken with Couscous & Onion (Curry),dinner,Moroccan,halal,595,46,62,17,couscous; chicken; onion; curry
+G1804,Moroccan Chickpeas with Barley & Zucchini (Herb-Lemon),lunch,Moroccan,"halal, kosher, vegan, vegetarian",500,19,89,7,barley; chickpeas; zucchini; herb-lemon
+G1805,Moroccan Fish with Barley & Onion (Herb-Lemon),brunch,Moroccan,"halal, kosher",396,30,46,8,barley; fish; onion; herb-lemon
+G1806,Moroccan Fish with Bread & Zucchini (Curry),breakfast,Moroccan,"halal, kosher",312,25,25,10,bread; fish; zucchini; curry
+G1807,Moroccan Lamb with Bread & Carrots (Herb-Lemon),dinner,Moroccan,,545,36,41,26,bread; lamb; carrots; herb-lemon
+G1808,Moroccan Fish with Barley & Zucchini (Herb-Lemon),lunch,Moroccan,"halal, kosher",480,39,53,11,barley; fish; zucchini; herb-lemon
+G1809,Moroccan Lamb with Bread & Zucchini (Curry),snack,Moroccan,,366,22,25,19,bread; lamb; zucchini; curry
+G1810,Moroccan Chickpeas with Barley & Zucchini (Curry),dinner,Moroccan,"halal, kosher, vegan, vegetarian",580,20,94,13,barley; chickpeas; zucchini; curry
+G1811,Moroccan Fish with Bread & Onion (Herb-Lemon),dinner,Moroccan,"halal, kosher",455,40,42,12,bread; fish; onion; herb-lemon
+G1812,Moroccan Chickpeas with Couscous & Carrots (Herb-Lemon),lunch,Moroccan,"halal, kosher, vegan, vegetarian",525,21,92,7,couscous; chickpeas; carrots; herb-lemon
+G1813,Moroccan Fish with Couscous & Carrots (Curry),dinner,Moroccan,"halal, kosher",585,42,61,17,couscous; fish; carrots; curry
+G1814,Moroccan Chicken with Couscous & Zucchini (Curry),dinner,Moroccan,halal,580,47,57,17,couscous; chicken; zucchini; curry
+G1815,Moroccan Chicken with Bread & Onion (Curry),brunch,Moroccan,halal,436,36,37,14,bread; chicken; onion; curry
+G1816,Moroccan Lamb with Bread & Zucchini (Curry),breakfast,Moroccan,,366,22,25,19,bread; lamb; zucchini; curry
+G1817,Moroccan Fish with Bread & Zucchini (Herb-Lemon),brunch,Moroccan,"halal, kosher",352,32,29,9,bread; fish; zucchini; herb-lemon
+G1818,Moroccan Chickpeas with Barley & Zucchini (Curry),snack,Moroccan,"halal, kosher, vegan, vegetarian",348,12,56,7,barley; chickpeas; zucchini; curry
+G1819,Moroccan Chicken with Couscous & Zucchini (Curry),snack,Moroccan,halal,348,28,34,10,couscous; chicken; zucchini; curry
+G1820,Moroccan Lamb with Barley & Zucchini (Curry),brunch,Moroccan,,520,28,46,24,barley; lamb; zucchini; curry
+G1821,Moroccan Lamb with Bread & Zucchini (Herb-Lemon),dinner,Moroccan,,530,37,37,26,bread; lamb; zucchini; herb-lemon
+G1822,Moroccan Chicken with Couscous & Carrots (Herb-Lemon),brunch,Moroccan,halal,412,36,44,8,couscous; chicken; carrots; herb-lemon
+G1823,Moroccan Chickpeas with Couscous & Carrots (Curry),dinner,Moroccan,"halal, kosher, vegan, vegetarian",605,22,97,13,couscous; chickpeas; carrots; curry
+G1824,Moroccan Lamb with Barley & Carrots (Curry),brunch,Moroccan,,532,28,49,24,barley; lamb; carrots; curry
+G1825,Australian Beef with Bread & Spinach (Herb-Lemon),breakfast,Australian,,306,24,21,13,bread; beef; spinach; herb-lemon
+G1826,Australian Fish with Rice & Onion (Herb-Lemon),snack,Australian,"halal, kosher",297,22,34,6,rice; fish; onion; herb-lemon
+G1827,Australian Chicken with Rice & Spinach (Herb-Lemon),lunch,Australian,halal,490,45,52,11,rice; chicken; spinach; herb-lemon
+G1828,Australian Fish with Potatoes & Onion (Herb-Lemon),lunch,Australian,"halal, kosher",505,39,58,10,potatoes; fish; onion; herb-lemon
+G1829,Australian Tofu with Rice & Spinach (Herb-Lemon),lunch,Australian,"halal, kosher, vegan, vegetarian",450,29,58,13,rice; tofu; spinach; herb-lemon
+G1830,Australian Chicken with Potatoes & Broccoli (Herb-Lemon),brunch,Australian,halal,420,36,46,8,potatoes; chicken; broccoli; herb-lemon
+G1831,Australian Tofu with Rice & Onion (Herb-Lemon),brunch,Australian,"halal, kosher, vegan, vegetarian",372,20,51,10,rice; tofu; onion; herb-lemon
+G1832,Australian Tofu with Bread & Spinach (Herb-Lemon),breakfast,Australian,"halal, kosher, vegan, vegetarian",246,18,25,8,bread; tofu; spinach; herb-lemon
+G1833,Australian Chicken with Rice & Broccoli (Herb-Lemon),snack,Australian,halal,309,27,34,7,rice; chicken; broccoli; herb-lemon
+G1834,Australian Chicken with Rice & Spinach (Herb-Lemon),lunch,Australian,halal,490,45,52,11,rice; chicken; spinach; herb-lemon
+G1835,Australian Tofu with Rice & Broccoli (Herb-Lemon),lunch,Australian,"halal, kosher, vegan, vegetarian",475,29,64,14,rice; tofu; broccoli; herb-lemon
+G1836,Australian Beef with Rice & Broccoli (Herb-Lemon),brunch,Australian,,460,31,46,17,rice; beef; broccoli; herb-lemon
+G1837,Australian Fish with Potatoes & Onion (Herb-Lemon),snack,Australian,"halal, kosher",303,23,34,6,potatoes; fish; onion; herb-lemon
+G1838,Australian Beef with Rice & Onion (Herb-Lemon),brunch,Australian,,452,28,46,16,rice; beef; onion; herb-lemon
+G1839,Australian Tofu with Potatoes & Onion (Herb-Lemon),dinner,Australian,"halal, kosher, vegan, vegetarian",475,27,64,12,potatoes; tofu; onion; herb-lemon
+G1840,Australian Fish with Potatoes & Broccoli (Herb-Lemon),dinner,Australian,"halal, kosher",515,42,58,11,potatoes; fish; broccoli; herb-lemon
+G1841,Australian Fish with Potatoes & Spinach (Herb-Lemon),breakfast,Australian,"halal, kosher",294,25,31,6,potatoes; fish; spinach; herb-lemon
+G1842,Australian Beef with Rice & Broccoli (Herb-Lemon),lunch,Australian,,575,39,58,22,rice; beef; broccoli; herb-lemon
+G1843,Australian Tofu with Rice & Broccoli (Herb-Lemon),lunch,Australian,"halal, kosher, vegan, vegetarian",475,29,64,14,rice; tofu; broccoli; herb-lemon
+G1844,Australian Fish with Rice & Onion (Herb-Lemon),breakfast,Australian,"halal, kosher",297,22,34,6,rice; fish; onion; herb-lemon
+G1845,Australian Fish with Rice & Onion (Herb-Lemon),lunch,Australian,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1846,Australian Chicken with Potatoes & Onion (Herb-Lemon),dinner,Australian,halal,515,43,58,10,potatoes; chicken; onion; herb-lemon
+G1847,Australian Chicken with Rice & Onion (Herb-Lemon),brunch,Australian,halal,404,33,46,8,rice; chicken; onion; herb-lemon
+G1848,Australian Tofu with Bread & Broccoli (Herb-Lemon),brunch,Australian,"halal, kosher, vegan, vegetarian",348,24,38,12,bread; tofu; broccoli; herb-lemon
+G1849,Australian Beef with Rice & Spinach (Herb-Lemon),lunch,Australian,,550,39,52,21,rice; beef; spinach; herb-lemon
+G1850,New Zealand Chicken with Rice & Onion (Herb-Lemon),dinner,New Zealand,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1851,New Zealand Chicken with Rice & Spinach (Herb-Lemon),brunch,New Zealand,halal,392,36,41,8,rice; chicken; spinach; herb-lemon
+G1852,New Zealand Tofu with Potatoes & Onion (Herb-Lemon),breakfast,New Zealand,"halal, kosher, vegan, vegetarian",285,16,38,7,potatoes; tofu; onion; herb-lemon
+G1853,New Zealand Chicken with Rice & Spinach (Herb-Lemon),lunch,New Zealand,halal,490,45,52,11,rice; chicken; spinach; herb-lemon
+G1854,New Zealand Lamb with Rice & Spinach (Herb-Lemon),snack,New Zealand,,342,22,31,15,rice; lamb; spinach; herb-lemon
+G1855,New Zealand Lamb with Bread & Spinach (Herb-Lemon),brunch,New Zealand,,424,31,28,20,bread; lamb; spinach; herb-lemon
+G1856,New Zealand Fish with Rice & Onion (Herb-Lemon),dinner,New Zealand,"halal, kosher",495,38,58,11,rice; fish; onion; herb-lemon
+G1857,New Zealand Chicken with Potatoes & Onion (Herb-Lemon),lunch,New Zealand,halal,515,43,58,10,potatoes; chicken; onion; herb-lemon
+G1858,New Zealand Tofu with Potatoes & Broccoli (Herb-Lemon),brunch,New Zealand,"halal, kosher, vegan, vegetarian",388,24,51,10,potatoes; tofu; broccoli; herb-lemon
+G1859,New Zealand Lamb with Rice & Spinach (Herb-Lemon),breakfast,New Zealand,,342,22,31,15,rice; lamb; spinach; herb-lemon
+G1860,New Zealand Chicken with Potatoes & Broccoli (Herb-Lemon),lunch,New Zealand,halal,525,46,58,11,potatoes; chicken; broccoli; herb-lemon
+G1861,New Zealand Chicken with Rice & Onion (Herb-Lemon),lunch,New Zealand,halal,505,42,58,11,rice; chicken; onion; herb-lemon
+G1862,New Zealand Chicken with Bread & Broccoli (Herb-Lemon),lunch,New Zealand,halal,475,47,42,13,bread; chicken; broccoli; herb-lemon
+G1863,New Zealand Lamb with Potatoes & Onion (Herb-Lemon),breakfast,New Zealand,,357,21,34,14,potatoes; lamb; onion; herb-lemon
+G1864,New Zealand Lamb with Bread & Onion (Herb-Lemon),brunch,New Zealand,,436,28,33,20,bread; lamb; onion; herb-lemon
+G1865,New Zealand Tofu with Bread & Broccoli (Herb-Lemon),dinner,New Zealand,"halal, kosher, vegan, vegetarian",435,31,48,15,bread; tofu; broccoli; herb-lemon
+G1866,New Zealand Lamb with Potatoes & Onion (Herb-Lemon),lunch,New Zealand,,595,35,58,24,potatoes; lamb; onion; herb-lemon
+G1867,New Zealand Lamb with Potatoes & Broccoli (Herb-Lemon),dinner,New Zealand,,605,38,58,25,potatoes; lamb; broccoli; herb-lemon
+G1868,New Zealand Fish with Potatoes & Onion (Herb-Lemon),dinner,New Zealand,"halal, kosher",505,39,58,10,potatoes; fish; onion; herb-lemon
+G1869,New Zealand Fish with Potatoes & Onion (Herb-Lemon),dinner,New Zealand,"halal, kosher",505,39,58,10,potatoes; fish; onion; herb-lemon
+G1870,New Zealand Tofu with Rice & Onion (Herb-Lemon),lunch,New Zealand,"halal, kosher, vegan, vegetarian",465,26,64,13,rice; tofu; onion; herb-lemon
+G1871,New Zealand Chicken with Potatoes & Spinach (Herb-Lemon),lunch,New Zealand,halal,500,46,52,10,potatoes; chicken; spinach; herb-lemon
+G1872,New Zealand Tofu with Potatoes & Broccoli (Herb-Lemon),lunch,New Zealand,"halal, kosher, vegan, vegetarian",485,30,64,13,potatoes; tofu; broccoli; herb-lemon
+G1873,New Zealand Lamb with Rice & Onion (Herb-Lemon),dinner,New Zealand,,585,34,58,25,rice; lamb; onion; herb-lemon
+G1874,New Zealand Lamb with Potatoes & Onion (Herb-Lemon),lunch,New Zealand,,595,35,58,24,potatoes; lamb; onion; herb-lemon
